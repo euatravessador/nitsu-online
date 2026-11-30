@@ -1,0 +1,10405 @@
+{
+ "chars": {
+  "elfa-f": {
+   "raca": "elfo",
+   "sexo": "f",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      405,
+      724
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 69,
+       "y": 304,
+       "w": 108,
+       "h": 95
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 38,
+       "y": 350,
+       "w": 80,
+       "h": 88
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 11,
+       "y": 391,
+       "w": 74,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 232,
+       "y": 304,
+       "w": 110,
+       "h": 93
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 293,
+       "y": 348,
+       "w": 75,
+       "h": 90
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 321,
+       "y": 391,
+       "w": 76,
+       "h": 64
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 87,
+       "y": 422,
+       "w": 117,
+       "h": 172
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 82,
+       "y": 527,
+       "w": 72,
+       "h": 127
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 65,
+       "y": 601,
+       "w": 70,
+       "h": 79
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 202,
+       "y": 422,
+       "w": 102,
+       "h": 172
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 237,
+       "y": 527,
+       "w": 57,
+       "h": 127
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 255,
+       "y": 601,
+       "w": 62,
+       "h": 78
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 34,
+       "y": 44,
+       "w": 340,
+       "h": 265
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 309,
+       "w": 405,
+       "h": 371
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       205.0,
+       305.0
+      ],
+      "tronco": [
+       205.0,
+       305.0
+      ],
+      "bracoA": [
+       150.0,
+       330.0
+      ],
+      "antebracoA": [
+       95.0,
+       372.0
+      ],
+      "maoA": [
+       60.0,
+       415.0
+      ],
+      "bracoB": [
+       258.0,
+       330.0
+      ],
+      "antebracoB": [
+       315.0,
+       370.0
+      ],
+      "maoB": [
+       345.0,
+       415.0
+      ],
+      "coxaA": [
+       165.0,
+       460.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       625.0
+      ],
+      "coxaB": [
+       240.0,
+       460.0
+      ],
+      "canelaB": [
+       265.0,
+       555.0
+      ],
+      "peB": [
+       265.0,
+       625.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 71,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 75,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 116,
+       "y": 354,
+       "w": 94,
+       "h": 86
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 82,
+       "h": 106
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 235,
+       "y": 292,
+       "w": 51,
+       "h": 64
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 241,
+       "y": 271,
+       "w": 71,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 71,
+       "y": 407,
+       "w": 94,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 56,
+       "y": 489,
+       "w": 71,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 57,
+       "y": 556,
+       "w": 58,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 201,
+       "y": 474,
+       "w": 48,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 207,
+       "y": 519,
+       "w": 80,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 27,
+       "y": 0,
+       "w": 339,
+       "h": 272
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 272,
+       "w": 326,
+       "h": 435
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       95.0,
+       345.0
+      ],
+      "maoA": [
+       140.0,
+       378.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       255.0,
+       335.0
+      ],
+      "maoB": [
+       265.0,
+       312.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       222.0,
+       500.0
+      ],
+      "peB": [
+       218.0,
+       543.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 191,
+       "y": 276,
+       "w": 84,
+       "h": 141
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 373,
+       "w": 73,
+       "h": 50
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 258,
+       "y": 378,
+       "w": 64,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 116,
+       "y": 419,
+       "w": 96,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 111,
+       "y": 534,
+       "w": 66,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 112,
+       "y": 586,
+       "w": 73,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 110,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 73,
+       "h": 99
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 574,
+       "w": 76,
+       "h": 39
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 46,
+       "y": 0,
+       "w": 307,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 12,
+       "y": 276,
+       "w": 318,
+       "h": 431
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       215.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       392.0
+      ],
+      "maoA": [
+       282.0,
+       402.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 86,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 79,
+       "h": 59
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 300,
+       "w": 63,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 281,
+       "w": 49,
+       "h": 63
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 49,
+       "h": 62
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 192,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 34,
+       "y": 4,
+       "w": 321,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 10,
+       "y": 279,
+       "w": 338,
+       "h": 428
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 104,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 265,
+       "y": 336,
+       "w": 56,
+       "h": 55
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 346,
+       "w": 57,
+       "h": 57
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 183
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 529,
+       "w": 57,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 49,
+       "h": 82
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 188
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 211,
+       "y": 529,
+       "w": 71,
+       "h": 108
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 586,
+       "w": 69,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 3,
+       "y": 4,
+       "w": 360,
+       "h": 270
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 7,
+       "y": 274,
+       "w": 335,
+       "h": 433
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       285.0,
+       355.0
+      ],
+      "maoB": [
+       300.0,
+       370.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 213,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 205,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 156,
+       "y": 354,
+       "w": 94,
+       "h": 86
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 86,
+       "y": 254,
+       "w": 82,
+       "h": 106
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 80,
+       "y": 292,
+       "w": 51,
+       "h": 64
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 54,
+       "y": 271,
+       "w": 71,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 201,
+       "y": 407,
+       "w": 94,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 239,
+       "y": 489,
+       "w": 71,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 251,
+       "y": 556,
+       "w": 58,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 107,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 117,
+       "y": 474,
+       "w": 48,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 79,
+       "y": 519,
+       "w": 80,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 0,
+       "y": 0,
+       "w": 339,
+       "h": 272
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 40,
+       "y": 272,
+       "w": 326,
+       "h": 435
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       144.0,
+       268.0
+      ],
+      "tronco": [
+       144.0,
+       268.0
+      ],
+      "bracoB": [
+       238.0,
+       283.0
+      ],
+      "antebracoB": [
+       271.0,
+       345.0
+      ],
+      "maoB": [
+       226.0,
+       378.0
+      ],
+      "bracoA": [
+       144.0,
+       278.0
+      ],
+      "antebracoA": [
+       111.0,
+       335.0
+      ],
+      "maoA": [
+       101.0,
+       312.0
+      ],
+      "coxaB": [
+       238.0,
+       443.0
+      ],
+      "canelaB": [
+       266.0,
+       515.0
+      ],
+      "peB": [
+       286.0,
+       580.0
+      ],
+      "coxaA": [
+       183.0,
+       443.0
+      ],
+      "canelaA": [
+       144.0,
+       500.0
+      ],
+      "peA": [
+       148.0,
+       543.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 91,
+       "y": 276,
+       "w": 84,
+       "h": 141
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 63,
+       "y": 373,
+       "w": 73,
+       "h": 50
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 44,
+       "y": 378,
+       "w": 64,
+       "h": 64
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 54,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 53,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 39,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 154,
+       "y": 419,
+       "w": 96,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 189,
+       "y": 534,
+       "w": 66,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 181,
+       "y": 586,
+       "w": 73,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 97,
+       "y": 419,
+       "w": 110,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 514,
+       "w": 73,
+       "h": 99
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 59,
+       "y": 574,
+       "w": 76,
+       "h": 39
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 13,
+       "y": 0,
+       "w": 307,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 36,
+       "y": 276,
+       "w": 318,
+       "h": 431
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       156.0,
+       272.0
+      ],
+      "tronco": [
+       156.0,
+       272.0
+      ],
+      "bracoB": [
+       151.0,
+       300.0
+      ],
+      "antebracoB": [
+       116.0,
+       392.0
+      ],
+      "maoB": [
+       84.0,
+       402.0
+      ],
+      "bracoA": [
+       151.0,
+       300.0
+      ],
+      "antebracoA": [
+       79.0,
+       325.0
+      ],
+      "maoA": [
+       74.0,
+       312.0
+      ],
+      "coxaB": [
+       191.0,
+       455.0
+      ],
+      "canelaB": [
+       216.0,
+       560.0
+      ],
+      "peB": [
+       231.0,
+       610.0
+      ],
+      "coxaA": [
+       171.0,
+       455.0
+      ],
+      "canelaA": [
+       131.0,
+       540.0
+      ],
+      "peA": [
+       111.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      366,
+      707
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 94,
+       "y": 276,
+       "w": 86,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 60,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 26,
+       "y": 386,
+       "w": 79,
+       "h": 59
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 76,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 58,
+       "y": 300,
+       "w": 63,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 53,
+       "y": 281,
+       "w": 49,
+       "h": 63
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 214,
+       "y": 529,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 581,
+       "w": 49,
+       "h": 62
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 111,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 115,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 101,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 11,
+       "y": 4,
+       "w": 321,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 18,
+       "y": 279,
+       "w": 338,
+       "h": 428
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       186.0,
+       275.0
+      ],
+      "tronco": [
+       186.0,
+       275.0
+      ],
+      "bracoB": [
+       156.0,
+       300.0
+      ],
+      "antebracoB": [
+       116.0,
+       365.0
+      ],
+      "maoB": [
+       81.0,
+       410.0
+      ],
+      "bracoA": [
+       161.0,
+       290.0
+      ],
+      "antebracoA": [
+       101.0,
+       330.0
+      ],
+      "maoA": [
+       78.0,
+       320.0
+      ],
+      "coxaB": [
+       216.0,
+       455.0
+      ],
+      "canelaB": [
+       241.0,
+       555.0
+      ],
+      "peB": [
+       256.0,
+       605.0
+      ],
+      "coxaA": [
+       156.0,
+       455.0
+      ],
+      "canelaA": [
+       148.0,
+       560.0
+      ],
+      "peA": [
+       142.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "elfo-m": {
+   "raca": "elfo",
+   "sexo": "m",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      437,
+      637
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 34,
+       "y": 238,
+       "w": 134,
+       "h": 130
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 27,
+       "y": 307,
+       "w": 67,
+       "h": 102
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 0,
+       "y": 350,
+       "w": 86,
+       "h": 80
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 268,
+       "y": 238,
+       "w": 134,
+       "h": 130
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 342,
+       "y": 307,
+       "w": 67,
+       "h": 102
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 350,
+       "y": 350,
+       "w": 86,
+       "h": 79
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 97,
+       "y": 416,
+       "w": 128,
+       "h": 159
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 93,
+       "y": 498,
+       "w": 80,
+       "h": 115
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 70,
+       "y": 550,
+       "w": 86,
+       "h": 87
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 211,
+       "y": 416,
+       "w": 125,
+       "h": 159
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 261,
+       "y": 498,
+       "w": 77,
+       "h": 115
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 275,
+       "y": 550,
+       "w": 86,
+       "h": 86
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 57,
+       "y": 0,
+       "w": 326,
+       "h": 259
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 259,
+       "w": 437,
+       "h": 377
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       218.0,
+       255.0
+      ],
+      "tronco": [
+       218.0,
+       255.0
+      ],
+      "bracoA": [
+       135.0,
+       270.0
+      ],
+      "antebracoA": [
+       65.0,
+       335.0
+      ],
+      "maoA": [
+       55.0,
+       380.0
+      ],
+      "bracoB": [
+       300.0,
+       270.0
+      ],
+      "antebracoB": [
+       370.0,
+       335.0
+      ],
+      "maoB": [
+       380.0,
+       380.0
+      ],
+      "coxaA": [
+       180.0,
+       460.0
+      ],
+      "canelaA": [
+       140.0,
+       530.0
+      ],
+      "peA": [
+       125.0,
+       580.0
+      ],
+      "coxaB": [
+       255.0,
+       460.0
+      ],
+      "canelaB": [
+       292.0,
+       530.0
+      ],
+      "peB": [
+       305.0,
+       580.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 71,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 75,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 116,
+       "y": 354,
+       "w": 94,
+       "h": 86
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 82,
+       "h": 106
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 235,
+       "y": 315,
+       "w": 54,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 244,
+       "y": 321,
+       "w": 66,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 64,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 54,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 556,
+       "w": 54,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 193,
+       "y": 474,
+       "w": 56,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 197,
+       "y": 519,
+       "w": 87,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 17,
+       "y": 12,
+       "w": 321,
+       "h": 260
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 14,
+       "y": 272,
+       "w": 303,
+       "h": 429
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       95.0,
+       345.0
+      ],
+      "maoA": [
+       140.0,
+       378.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       255.0,
+       335.0
+      ],
+      "maoB": [
+       268.0,
+       345.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       222.0,
+       500.0
+      ],
+      "peB": [
+       218.0,
+       543.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 121,
+       "y": 276,
+       "w": 64,
+       "h": 137
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 125,
+       "y": 368,
+       "w": 156,
+       "h": 53
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 236,
+       "y": 377,
+       "w": 58,
+       "h": 62
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 272,
+       "w": 57,
+       "h": 65
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 101,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 64,
+       "h": 101
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 574,
+       "w": 42,
+       "h": 41
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 12,
+       "y": 0,
+       "w": 327,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 25,
+       "y": 276,
+       "w": 301,
+       "h": 425
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       160.0,
+       300.0
+      ],
+      "antebracoA": [
+       145.0,
+       388.0
+      ],
+      "maoA": [
+       260.0,
+       400.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 69,
+       "h": 82
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 42,
+       "h": 43
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 300,
+       "w": 64,
+       "h": 50
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 282,
+       "w": 60,
+       "h": 63
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 63,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 49,
+       "h": 67
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 192,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 16,
+       "y": 13,
+       "w": 320,
+       "h": 266
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 35,
+       "y": 279,
+       "w": 297,
+       "h": 422
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 28,
+       "y": 296,
+       "w": 92,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 30,
+       "y": 366,
+       "w": 46,
+       "h": 65
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 31,
+       "y": 386,
+       "w": 64,
+       "h": 58
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 226,
+       "y": 291,
+       "w": 78,
+       "h": 119
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 260,
+       "y": 365,
+       "w": 46,
+       "h": 66
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 261,
+       "y": 386,
+       "w": 46,
+       "h": 50
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 188
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 529,
+       "w": 73,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 54,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 188
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 529,
+       "w": 73,
+       "h": 108
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 586,
+       "w": 69,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 3,
+       "y": 25,
+       "w": 345,
+       "h": 249
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 12,
+       "y": 274,
+       "w": 308,
+       "h": 427
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       95.0,
+       320.0
+      ],
+      "antebracoA": [
+       50.0,
+       385.0
+      ],
+      "maoA": [
+       55.0,
+       410.0
+      ],
+      "bracoB": [
+       250.0,
+       315.0
+      ],
+      "antebracoB": [
+       280.0,
+       385.0
+      ],
+      "maoB": [
+       285.0,
+       410.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 199,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 191,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 142,
+       "y": 354,
+       "w": 94,
+       "h": 86
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 72,
+       "y": 254,
+       "w": 82,
+       "h": 106
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 63,
+       "y": 315,
+       "w": 54,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 42,
+       "y": 321,
+       "w": 66,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 187,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 225,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 242,
+       "y": 556,
+       "w": 54,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 93,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 103,
+       "y": 474,
+       "w": 56,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 68,
+       "y": 519,
+       "w": 87,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 14,
+       "y": 12,
+       "w": 321,
+       "h": 260
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 35,
+       "y": 272,
+       "w": 303,
+       "h": 429
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       130.0,
+       268.0
+      ],
+      "tronco": [
+       130.0,
+       268.0
+      ],
+      "bracoB": [
+       224.0,
+       283.0
+      ],
+      "antebracoB": [
+       257.0,
+       345.0
+      ],
+      "maoB": [
+       212.0,
+       378.0
+      ],
+      "bracoA": [
+       130.0,
+       278.0
+      ],
+      "antebracoA": [
+       97.0,
+       335.0
+      ],
+      "maoA": [
+       84.0,
+       345.0
+      ],
+      "coxaB": [
+       224.0,
+       443.0
+      ],
+      "canelaB": [
+       252.0,
+       515.0
+      ],
+      "peB": [
+       272.0,
+       580.0
+      ],
+      "coxaA": [
+       169.0,
+       443.0
+      ],
+      "canelaA": [
+       130.0,
+       500.0
+      ],
+      "peA": [
+       134.0,
+       543.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 167,
+       "y": 276,
+       "w": 64,
+       "h": 137
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 71,
+       "y": 368,
+       "w": 156,
+       "h": 53
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 58,
+       "y": 377,
+       "w": 58,
+       "h": 62
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 40,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 39,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 27,
+       "y": 272,
+       "w": 57,
+       "h": 65
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 140,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 175,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 167,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 92,
+       "y": 419,
+       "w": 101,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 79,
+       "y": 514,
+       "w": 64,
+       "h": 101
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 79,
+       "y": 574,
+       "w": 42,
+       "h": 41
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 13,
+       "y": 0,
+       "w": 327,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 26,
+       "y": 276,
+       "w": 301,
+       "h": 425
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       142.0,
+       272.0
+      ],
+      "tronco": [
+       142.0,
+       272.0
+      ],
+      "bracoB": [
+       192.0,
+       300.0
+      ],
+      "antebracoB": [
+       207.0,
+       388.0
+      ],
+      "maoB": [
+       92.0,
+       400.0
+      ],
+      "bracoA": [
+       137.0,
+       300.0
+      ],
+      "antebracoA": [
+       65.0,
+       325.0
+      ],
+      "maoA": [
+       60.0,
+       312.0
+      ],
+      "coxaB": [
+       177.0,
+       455.0
+      ],
+      "canelaB": [
+       202.0,
+       560.0
+      ],
+      "peB": [
+       217.0,
+       610.0
+      ],
+      "coxaA": [
+       157.0,
+       455.0
+      ],
+      "canelaA": [
+       117.0,
+       540.0
+      ],
+      "peA": [
+       97.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      352,
+      701
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 77,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 53,
+       "y": 345,
+       "w": 69,
+       "h": 82
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 49,
+       "y": 386,
+       "w": 42,
+       "h": 43
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 62,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 43,
+       "y": 300,
+       "w": 64,
+       "h": 50
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 28,
+       "y": 282,
+       "w": 60,
+       "h": 63
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 165,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 205,
+       "y": 529,
+       "w": 63,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 217,
+       "y": 581,
+       "w": 49,
+       "h": 67
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 97,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 101,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 87,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 16,
+       "y": 13,
+       "w": 320,
+       "h": 266
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 20,
+       "y": 279,
+       "w": 297,
+       "h": 422
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       172.0,
+       275.0
+      ],
+      "tronco": [
+       172.0,
+       275.0
+      ],
+      "bracoB": [
+       142.0,
+       300.0
+      ],
+      "antebracoB": [
+       102.0,
+       365.0
+      ],
+      "maoB": [
+       67.0,
+       410.0
+      ],
+      "bracoA": [
+       147.0,
+       290.0
+      ],
+      "antebracoA": [
+       87.0,
+       330.0
+      ],
+      "maoA": [
+       64.0,
+       320.0
+      ],
+      "coxaB": [
+       202.0,
+       455.0
+      ],
+      "canelaB": [
+       227.0,
+       555.0
+      ],
+      "peB": [
+       242.0,
+       605.0
+      ],
+      "coxaA": [
+       142.0,
+       455.0
+      ],
+      "canelaA": [
+       134.0,
+       560.0
+      ],
+      "peA": [
+       128.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "elfo-sombrio-f": {
+   "raca": "elfo-sombrio",
+   "sexo": "f",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 61,
+       "y": 276,
+       "w": 74,
+       "h": 119
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 65,
+       "y": 315,
+       "w": 76,
+       "h": 76
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 96,
+       "y": 294,
+       "w": 67,
+       "h": 66
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 248,
+       "y": 281,
+       "w": 59,
+       "h": 106
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 252,
+       "y": 342,
+       "w": 61,
+       "h": 69
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 366,
+       "w": 75,
+       "h": 69
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 72,
+       "y": 427,
+       "w": 107,
+       "h": 162
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 59,
+       "y": 524,
+       "w": 78,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 576,
+       "w": 54,
+       "h": 104
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 217,
+       "y": 427,
+       "w": 87,
+       "h": 162
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 239,
+       "y": 524,
+       "w": 66,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 257,
+       "y": 576,
+       "w": 78,
+       "h": 94
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 0,
+       "y": 4,
+       "w": 399,
+       "h": 278
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 11,
+       "y": 282,
+       "w": 362,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       278.0
+      ],
+      "tronco": [
+       210.0,
+       278.0
+      ],
+      "bracoA": [
+       110.0,
+       300.0
+      ],
+      "antebracoA": [
+       85.0,
+       370.0
+      ],
+      "maoA": [
+       120.0,
+       335.0
+      ],
+      "bracoB": [
+       282.0,
+       305.0
+      ],
+      "antebracoB": [
+       272.0,
+       362.0
+      ],
+      "maoB": [
+       292.0,
+       390.0
+      ],
+      "coxaA": [
+       140.0,
+       465.0
+      ],
+      "canelaA": [
+       110.0,
+       550.0
+      ],
+      "peA": [
+       85.0,
+       600.0
+      ],
+      "coxaB": [
+       255.0,
+       465.0
+      ],
+      "canelaB": [
+       265.0,
+       550.0
+      ],
+      "peB": [
+       278.0,
+       600.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 111,
+       "y": 274,
+       "w": 79,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 115,
+       "y": 345,
+       "w": 56,
+       "h": 56
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 126,
+       "y": 356,
+       "w": 71,
+       "h": 74
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 147,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 300,
+       "y": 300,
+       "w": 51,
+       "h": 66
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 306,
+       "y": 276,
+       "w": 61,
+       "h": 69
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 91,
+       "y": 407,
+       "w": 74,
+       "h": 144
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 89,
+       "y": 531,
+       "w": 34,
+       "h": 74
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 77,
+       "y": 568,
+       "w": 38,
+       "h": 95
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 155,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 239,
+       "y": 489,
+       "w": 53,
+       "h": 93
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 253,
+       "y": 531,
+       "w": 72,
+       "h": 92
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 17,
+       "y": 0,
+       "w": 367,
+       "h": 272
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 16,
+       "y": 272,
+       "w": 364,
+       "h": 422
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       165.0,
+       298.0
+      ],
+      "antebracoA": [
+       135.0,
+       365.0
+      ],
+      "maoA": [
+       150.0,
+       380.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       320.0,
+       345.0
+      ],
+      "maoB": [
+       330.0,
+       320.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       265.0,
+       515.0
+      ],
+      "peB": [
+       262.0,
+       555.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 191,
+       "y": 276,
+       "w": 84,
+       "h": 141
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 372,
+       "w": 73,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 258,
+       "y": 378,
+       "w": 72,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 295,
+       "w": 76,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 298,
+       "y": 266,
+       "w": 72,
+       "h": 74
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 117,
+       "y": 419,
+       "w": 95,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 73,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 572,
+       "w": 76,
+       "h": 39
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 18,
+       "y": 0,
+       "w": 358,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 18,
+       "y": 276,
+       "w": 363,
+       "h": 418
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       215.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       392.0
+      ],
+      "maoA": [
+       282.0,
+       402.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       322.0,
+       315.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 76,
+       "h": 84
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 66,
+       "h": 48
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 295,
+       "w": 88,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 288,
+       "y": 276,
+       "w": 69,
+       "h": 64
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 49,
+       "h": 53
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 177
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 213,
+       "y": 534,
+       "w": 38,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 211,
+       "y": 601,
+       "w": 54,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 20,
+       "y": 0,
+       "w": 351,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 20,
+       "y": 279,
+       "w": 360,
+       "h": 415
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       312.0,
+       315.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 42,
+       "y": 296,
+       "w": 83,
+       "h": 119
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 40,
+       "y": 372,
+       "w": 46,
+       "h": 64
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 36,
+       "y": 391,
+       "w": 54,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 109,
+       "h": 134
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 270,
+       "y": 365,
+       "w": 56,
+       "h": 66
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 281,
+       "y": 386,
+       "w": 59,
+       "h": 59
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 188
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 70,
+       "y": 529,
+       "w": 72,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 56,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 180
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 223,
+       "y": 529,
+       "w": 59,
+       "h": 87
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 258,
+       "y": 587,
+       "w": 42,
+       "h": 84
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 0,
+       "y": 5,
+       "w": 400,
+       "h": 269
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 27,
+       "y": 274,
+       "w": 345,
+       "h": 420
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       100.0,
+       320.0
+      ],
+      "antebracoA": [
+       65.0,
+       390.0
+      ],
+      "maoA": [
+       60.0,
+       415.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       290.0,
+       385.0
+      ],
+      "maoB": [
+       305.0,
+       410.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 210,
+       "y": 274,
+       "w": 79,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 229,
+       "y": 345,
+       "w": 56,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 203,
+       "y": 356,
+       "w": 71,
+       "h": 74
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 55,
+       "y": 254,
+       "w": 147,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 49,
+       "y": 300,
+       "w": 51,
+       "h": 66
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 33,
+       "y": 276,
+       "w": 61,
+       "h": 69
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 235,
+       "y": 407,
+       "w": 74,
+       "h": 144
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 277,
+       "y": 531,
+       "w": 34,
+       "h": 74
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 285,
+       "y": 568,
+       "w": 38,
+       "h": 95
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 98,
+       "y": 407,
+       "w": 155,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 108,
+       "y": 489,
+       "w": 53,
+       "h": 93
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 75,
+       "y": 531,
+       "w": 72,
+       "h": 92
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 16,
+       "y": 0,
+       "w": 367,
+       "h": 272
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 20,
+       "y": 272,
+       "w": 364,
+       "h": 422
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       178.0,
+       268.0
+      ],
+      "tronco": [
+       178.0,
+       268.0
+      ],
+      "bracoB": [
+       235.0,
+       298.0
+      ],
+      "antebracoB": [
+       265.0,
+       365.0
+      ],
+      "maoB": [
+       250.0,
+       380.0
+      ],
+      "bracoA": [
+       178.0,
+       278.0
+      ],
+      "antebracoA": [
+       80.0,
+       345.0
+      ],
+      "maoA": [
+       70.0,
+       320.0
+      ],
+      "coxaB": [
+       272.0,
+       443.0
+      ],
+      "canelaB": [
+       300.0,
+       515.0
+      ],
+      "peB": [
+       320.0,
+       580.0
+      ],
+      "coxaA": [
+       217.0,
+       443.0
+      ],
+      "canelaA": [
+       135.0,
+       515.0
+      ],
+      "peA": [
+       138.0,
+       555.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 125,
+       "y": 276,
+       "w": 84,
+       "h": 141
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 97,
+       "y": 372,
+       "w": 73,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 70,
+       "y": 378,
+       "w": 72,
+       "h": 64
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 88,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 57,
+       "y": 295,
+       "w": 76,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 30,
+       "y": 266,
+       "w": 72,
+       "h": 74
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 188,
+       "y": 419,
+       "w": 95,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 223,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 215,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 128,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 118,
+       "y": 514,
+       "w": 73,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 93,
+       "y": 572,
+       "w": 76,
+       "h": 39
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 24,
+       "y": 0,
+       "w": 358,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 19,
+       "y": 276,
+       "w": 363,
+       "h": 418
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       190.0,
+       272.0
+      ],
+      "tronco": [
+       190.0,
+       272.0
+      ],
+      "bracoB": [
+       185.0,
+       300.0
+      ],
+      "antebracoB": [
+       150.0,
+       392.0
+      ],
+      "maoB": [
+       118.0,
+       402.0
+      ],
+      "bracoA": [
+       185.0,
+       300.0
+      ],
+      "antebracoA": [
+       113.0,
+       325.0
+      ],
+      "maoA": [
+       78.0,
+       315.0
+      ],
+      "coxaB": [
+       225.0,
+       455.0
+      ],
+      "canelaB": [
+       250.0,
+       560.0
+      ],
+      "peB": [
+       265.0,
+       610.0
+      ],
+      "coxaA": [
+       205.0,
+       455.0
+      ],
+      "canelaA": [
+       165.0,
+       540.0
+      ],
+      "peA": [
+       145.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      400,
+      694
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 125,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 94,
+       "y": 345,
+       "w": 76,
+       "h": 84
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 73,
+       "y": 386,
+       "w": 66,
+       "h": 48
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 110,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 67,
+       "y": 295,
+       "w": 88,
+       "h": 56
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 43,
+       "y": 276,
+       "w": 69,
+       "h": 64
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 213,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 248,
+       "y": 529,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 265,
+       "y": 581,
+       "w": 49,
+       "h": 53
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 145,
+       "y": 419,
+       "w": 81,
+       "h": 177
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 149,
+       "y": 534,
+       "w": 38,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 135,
+       "y": 601,
+       "w": 54,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 29,
+       "y": 0,
+       "w": 351,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 20,
+       "y": 279,
+       "w": 360,
+       "h": 415
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       220.0,
+       275.0
+      ],
+      "tronco": [
+       220.0,
+       275.0
+      ],
+      "bracoB": [
+       190.0,
+       300.0
+      ],
+      "antebracoB": [
+       150.0,
+       365.0
+      ],
+      "maoB": [
+       115.0,
+       410.0
+      ],
+      "bracoA": [
+       195.0,
+       290.0
+      ],
+      "antebracoA": [
+       135.0,
+       330.0
+      ],
+      "maoA": [
+       88.0,
+       315.0
+      ],
+      "coxaB": [
+       250.0,
+       455.0
+      ],
+      "canelaB": [
+       275.0,
+       555.0
+      ],
+      "peB": [
+       290.0,
+       605.0
+      ],
+      "coxaA": [
+       190.0,
+       455.0
+      ],
+      "canelaA": [
+       182.0,
+       560.0
+      ],
+      "peA": [
+       176.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "elfo-sombrio-m": {
+   "raca": "elfo-sombrio",
+   "sexo": "m",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 10,
+       "y": 274,
+       "w": 92,
+       "h": 123
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 11,
+       "y": 333,
+       "w": 90,
+       "h": 60
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 52,
+       "y": 299,
+       "w": 100,
+       "h": 83
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 229,
+       "y": 264,
+       "w": 98,
+       "h": 118
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 243,
+       "y": 333,
+       "w": 82,
+       "h": 85
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 239,
+       "y": 369,
+       "w": 63,
+       "h": 78
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 44,
+       "y": 464,
+       "w": 98,
+       "h": 128
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 44,
+       "y": 529,
+       "w": 63,
+       "h": 93
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 31,
+       "y": 571,
+       "w": 64,
+       "h": 99
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 204,
+       "y": 464,
+       "w": 88,
+       "h": 121
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 230,
+       "y": 522,
+       "w": 59,
+       "h": 100
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 238,
+       "y": 571,
+       "w": 87,
+       "h": 80
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 2,
+       "y": 27,
+       "w": 341,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 294,
+       "w": 343,
+       "h": 397
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       175.0,
+       290.0
+      ],
+      "tronco": [
+       175.0,
+       290.0
+      ],
+      "bracoA": [
+       75.0,
+       300.0
+      ],
+      "antebracoA": [
+       30.0,
+       370.0
+      ],
+      "maoA": [
+       78.0,
+       355.0
+      ],
+      "bracoB": [
+       255.0,
+       290.0
+      ],
+      "antebracoB": [
+       305.0,
+       355.0
+      ],
+      "maoB": [
+       265.0,
+       395.0
+      ],
+      "coxaA": [
+       105.0,
+       500.0
+      ],
+      "canelaA": [
+       80.0,
+       555.0
+      ],
+      "peA": [
+       70.0,
+       595.0
+      ],
+      "coxaB": [
+       240.0,
+       500.0
+      ],
+      "canelaB": [
+       255.0,
+       548.0
+      ],
+      "peB": [
+       262.0,
+       595.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 46,
+       "y": 259,
+       "w": 107,
+       "h": 121
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 50,
+       "y": 335,
+       "w": 66,
+       "h": 78
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 71,
+       "y": 368,
+       "w": 119,
+       "h": 72
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 82,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 235,
+       "y": 292,
+       "w": 51,
+       "h": 63
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 241,
+       "y": 271,
+       "w": 71,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 64,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 54,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 556,
+       "w": 51,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 197,
+       "y": 474,
+       "w": 52,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 213,
+       "y": 519,
+       "w": 74,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 7,
+       "y": 15,
+       "w": 312,
+       "h": 257
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 15,
+       "y": 272,
+       "w": 321,
+       "h": 419
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       70.0,
+       355.0
+      ],
+      "maoA": [
+       95.0,
+       392.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       255.0,
+       335.0
+      ],
+      "maoB": [
+       265.0,
+       312.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       222.0,
+       500.0
+      ],
+      "peB": [
+       218.0,
+       543.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 91,
+       "y": 276,
+       "w": 94,
+       "h": 134
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 95,
+       "y": 365,
+       "w": 126,
+       "h": 56
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 176,
+       "y": 376,
+       "w": 89,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 118,
+       "h": 62
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 41
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 271,
+       "w": 59,
+       "h": 59
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 163
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 535,
+       "w": 68,
+       "h": 102
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 601,
+       "w": 59,
+       "h": 74
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 515,
+       "w": 69,
+       "h": 79
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 233,
+       "y": 572,
+       "w": 55,
+       "h": 22
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 13,
+       "y": 0,
+       "w": 316,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 20,
+       "y": 276,
+       "w": 310,
+       "h": 415
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       160.0,
+       300.0
+      ],
+      "antebracoA": [
+       115.0,
+       385.0
+      ],
+      "maoA": [
+       200.0,
+       400.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 88,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 346,
+       "w": 76,
+       "h": 85
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 72,
+       "h": 58
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 108,
+       "h": 80
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 300,
+       "w": 63,
+       "h": 40
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 281,
+       "w": 55,
+       "h": 51
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 168
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 85,
+       "y": 538,
+       "w": 35,
+       "h": 65
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 87,
+       "y": 581,
+       "w": 27,
+       "h": 19
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 192,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 88
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 9,
+       "y": 17,
+       "w": 307,
+       "h": 262
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 18,
+       "y": 279,
+       "w": 315,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 16,
+       "y": 276,
+       "w": 89,
+       "h": 119
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 20,
+       "y": 350,
+       "w": 46,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 21,
+       "y": 371,
+       "w": 63,
+       "h": 46
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 104,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 265,
+       "y": 335,
+       "w": 56,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 346,
+       "w": 48,
+       "h": 56
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 185
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 530,
+       "w": 45,
+       "h": 97
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 67,
+       "y": 586,
+       "w": 35,
+       "h": 44
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 188
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 211,
+       "y": 529,
+       "w": 71,
+       "h": 108
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 586,
+       "w": 69,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 15,
+       "y": 21,
+       "w": 318,
+       "h": 253
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 9,
+       "y": 274,
+       "w": 325,
+       "h": 417
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       80.0,
+       300.0
+      ],
+      "antebracoA": [
+       40.0,
+       370.0
+      ],
+      "maoA": [
+       45.0,
+       395.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       285.0,
+       355.0
+      ],
+      "maoB": [
+       300.0,
+       370.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 190,
+       "y": 259,
+       "w": 107,
+       "h": 121
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 227,
+       "y": 335,
+       "w": 66,
+       "h": 78
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 153,
+       "y": 368,
+       "w": 119,
+       "h": 72
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 63,
+       "y": 254,
+       "w": 82,
+       "h": 104
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 57,
+       "y": 292,
+       "w": 51,
+       "h": 63
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 31,
+       "y": 271,
+       "w": 71,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 178,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 216,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 236,
+       "y": 556,
+       "w": 51,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 84,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 94,
+       "y": 474,
+       "w": 52,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 519,
+       "w": 74,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 24,
+       "y": 15,
+       "w": 312,
+       "h": 257
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 7,
+       "y": 272,
+       "w": 321,
+       "h": 419
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       121.0,
+       268.0
+      ],
+      "tronco": [
+       121.0,
+       268.0
+      ],
+      "bracoB": [
+       215.0,
+       283.0
+      ],
+      "antebracoB": [
+       273.0,
+       355.0
+      ],
+      "maoB": [
+       248.0,
+       392.0
+      ],
+      "bracoA": [
+       121.0,
+       278.0
+      ],
+      "antebracoA": [
+       88.0,
+       335.0
+      ],
+      "maoA": [
+       78.0,
+       312.0
+      ],
+      "coxaB": [
+       215.0,
+       443.0
+      ],
+      "canelaB": [
+       243.0,
+       515.0
+      ],
+      "peB": [
+       263.0,
+       580.0
+      ],
+      "coxaA": [
+       160.0,
+       443.0
+      ],
+      "canelaA": [
+       121.0,
+       500.0
+      ],
+      "peA": [
+       125.0,
+       543.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 158,
+       "y": 276,
+       "w": 94,
+       "h": 134
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 122,
+       "y": 365,
+       "w": 126,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 78,
+       "y": 376,
+       "w": 89,
+       "h": 64
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 34,
+       "y": 276,
+       "w": 118,
+       "h": 62
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 30,
+       "y": 292,
+       "w": 46,
+       "h": 41
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 16,
+       "y": 271,
+       "w": 59,
+       "h": 59
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 131,
+       "y": 419,
+       "w": 98,
+       "h": 163
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 166,
+       "y": 535,
+       "w": 68,
+       "h": 102
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 173,
+       "y": 601,
+       "w": 59,
+       "h": 74
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 71,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 65,
+       "y": 515,
+       "w": 69,
+       "h": 79
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 55,
+       "y": 572,
+       "w": 55,
+       "h": 22
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 14,
+       "y": 0,
+       "w": 316,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 13,
+       "y": 276,
+       "w": 310,
+       "h": 415
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       133.0,
+       272.0
+      ],
+      "tronco": [
+       133.0,
+       272.0
+      ],
+      "bracoB": [
+       183.0,
+       300.0
+      ],
+      "antebracoB": [
+       228.0,
+       385.0
+      ],
+      "maoB": [
+       143.0,
+       400.0
+      ],
+      "bracoA": [
+       128.0,
+       300.0
+      ],
+      "antebracoA": [
+       56.0,
+       325.0
+      ],
+      "maoA": [
+       51.0,
+       312.0
+      ],
+      "coxaB": [
+       168.0,
+       455.0
+      ],
+      "canelaB": [
+       193.0,
+       560.0
+      ],
+      "peB": [
+       208.0,
+       610.0
+      ],
+      "coxaA": [
+       148.0,
+       455.0
+      ],
+      "canelaA": [
+       108.0,
+       540.0
+      ],
+      "peA": [
+       88.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      343,
+      691
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 69,
+       "y": 276,
+       "w": 88,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 37,
+       "y": 346,
+       "w": 76,
+       "h": 85
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 10,
+       "y": 386,
+       "w": 72,
+       "h": 58
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 54,
+       "y": 266,
+       "w": 108,
+       "h": 80
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 35,
+       "y": 300,
+       "w": 63,
+       "h": 40
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 24,
+       "y": 281,
+       "w": 55,
+       "h": 51
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 156,
+       "y": 419,
+       "w": 98,
+       "h": 168
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 223,
+       "y": 538,
+       "w": 35,
+       "h": 65
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 229,
+       "y": 581,
+       "w": 27,
+       "h": 19
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 88,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 92,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 78,
+       "y": 601,
+       "w": 65,
+       "h": 88
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 27,
+       "y": 17,
+       "w": 307,
+       "h": 262
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 10,
+       "y": 279,
+       "w": 315,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       163.0,
+       275.0
+      ],
+      "tronco": [
+       163.0,
+       275.0
+      ],
+      "bracoB": [
+       133.0,
+       300.0
+      ],
+      "antebracoB": [
+       93.0,
+       365.0
+      ],
+      "maoB": [
+       58.0,
+       410.0
+      ],
+      "bracoA": [
+       138.0,
+       290.0
+      ],
+      "antebracoA": [
+       78.0,
+       330.0
+      ],
+      "maoA": [
+       55.0,
+       320.0
+      ],
+      "coxaB": [
+       193.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       555.0
+      ],
+      "peB": [
+       233.0,
+       605.0
+      ],
+      "coxaA": [
+       133.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       560.0
+      ],
+      "peA": [
+       119.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "humana-f": {
+   "raca": "humano",
+   "sexo": "f",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 64,
+       "y": 276,
+       "w": 111,
+       "h": 104
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 68,
+       "y": 298,
+       "w": 71,
+       "h": 78
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 96,
+       "y": 274,
+       "w": 67,
+       "h": 67
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 238,
+       "y": 274,
+       "w": 87,
+       "h": 103
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 278,
+       "y": 332,
+       "w": 43,
+       "h": 53
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 342,
+       "w": 65,
+       "h": 59
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 76,
+       "y": 404,
+       "w": 111,
+       "h": 163
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 62,
+       "y": 504,
+       "w": 77,
+       "h": 123
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 58,
+       "y": 576,
+       "w": 55,
+       "h": 94
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 120,
+       "h": 163
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 236,
+       "y": 504,
+       "w": 76,
+       "h": 123
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 261,
+       "y": 576,
+       "w": 64,
+       "h": 71
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 0,
+       "y": 3,
+       "w": 359,
+       "h": 269
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 272,
+       "w": 360,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       182.0,
+       268.0
+      ],
+      "tronco": [
+       182.0,
+       268.0
+      ],
+      "bracoA": [
+       150.0,
+       300.0
+      ],
+      "antebracoA": [
+       88.0,
+       355.0
+      ],
+      "maoA": [
+       118.0,
+       318.0
+      ],
+      "bracoB": [
+       262.0,
+       298.0
+      ],
+      "antebracoB": [
+       300.0,
+       352.0
+      ],
+      "maoB": [
+       298.0,
+       364.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       112.0,
+       530.0
+      ],
+      "peA": [
+       88.0,
+       600.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       262.0,
+       530.0
+      ],
+      "peB": [
+       285.0,
+       600.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 71,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 75,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 116,
+       "y": 354,
+       "w": 77,
+       "h": 66
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 115,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 260,
+       "y": 298,
+       "w": 49,
+       "h": 68
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 256,
+       "y": 268,
+       "w": 69,
+       "h": 75
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 83,
+       "y": 407,
+       "w": 82,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 72,
+       "y": 491,
+       "w": 55,
+       "h": 116
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 63,
+       "y": 556,
+       "w": 52,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 195,
+       "y": 474,
+       "w": 54,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 213,
+       "y": 519,
+       "w": 74,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 5,
+       "y": 4,
+       "w": 350,
+       "h": 268
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 6,
+       "y": 272,
+       "w": 333,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       95.0,
+       345.0
+      ],
+      "maoA": [
+       140.0,
+       378.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       288.0,
+       345.0
+      ],
+      "maoB": [
+       280.0,
+       318.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       222.0,
+       500.0
+      ],
+      "peB": [
+       218.0,
+       543.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 146,
+       "y": 271,
+       "w": 59,
+       "h": 134
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 160,
+       "y": 360,
+       "w": 123,
+       "h": 52
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 238,
+       "y": 368,
+       "w": 75,
+       "h": 50
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 119,
+       "h": 74
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 271,
+       "w": 59,
+       "h": 63
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 111,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 73,
+       "h": 91
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 572,
+       "w": 65,
+       "h": 33
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 18,
+       "y": 1,
+       "w": 329,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 13,
+       "y": 276,
+       "w": 319,
+       "h": 408
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       170.0,
+       295.0
+      ],
+      "antebracoA": [
+       180.0,
+       380.0
+      ],
+      "maoA": [
+       262.0,
+       392.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 89,
+       "h": 113
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 55,
+       "h": 55
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 300,
+       "w": 64,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 281,
+       "w": 61,
+       "h": 64
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 67,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 49,
+       "h": 44
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 192,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 83
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 8,
+       "y": 0,
+       "w": 344,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 10,
+       "y": 279,
+       "w": 342,
+       "h": 405
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 104,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 265,
+       "y": 335,
+       "w": 56,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 346,
+       "w": 63,
+       "h": 46
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 187
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 529,
+       "w": 62,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 51,
+       "h": 76
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 188
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 218,
+       "y": 529,
+       "w": 64,
+       "h": 108
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 235,
+       "y": 586,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 1,
+       "y": 13,
+       "w": 338,
+       "h": 261
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 3,
+       "y": 274,
+       "w": 356,
+       "h": 410
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       285.0,
+       355.0
+      ],
+      "maoB": [
+       300.0,
+       370.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 207,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 199,
+       "y": 325,
+       "w": 86,
+       "h": 74
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 167,
+       "y": 354,
+       "w": 77,
+       "h": 66
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 47,
+       "y": 254,
+       "w": 115,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 51,
+       "y": 298,
+       "w": 49,
+       "h": 68
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 35,
+       "y": 268,
+       "w": 69,
+       "h": 75
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 195,
+       "y": 407,
+       "w": 82,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 233,
+       "y": 491,
+       "w": 55,
+       "h": 116
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 245,
+       "y": 556,
+       "w": 52,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 101,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 111,
+       "y": 474,
+       "w": 54,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 73,
+       "y": 519,
+       "w": 74,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 5,
+       "y": 4,
+       "w": 350,
+       "h": 268
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 21,
+       "y": 272,
+       "w": 333,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       138.0,
+       268.0
+      ],
+      "tronco": [
+       138.0,
+       268.0
+      ],
+      "bracoB": [
+       232.0,
+       283.0
+      ],
+      "antebracoB": [
+       265.0,
+       345.0
+      ],
+      "maoB": [
+       220.0,
+       378.0
+      ],
+      "bracoA": [
+       138.0,
+       278.0
+      ],
+      "antebracoA": [
+       72.0,
+       345.0
+      ],
+      "maoA": [
+       80.0,
+       318.0
+      ],
+      "coxaB": [
+       232.0,
+       443.0
+      ],
+      "canelaB": [
+       260.0,
+       515.0
+      ],
+      "peB": [
+       280.0,
+       580.0
+      ],
+      "coxaA": [
+       177.0,
+       443.0
+      ],
+      "canelaA": [
+       138.0,
+       500.0
+      ],
+      "peA": [
+       142.0,
+       543.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 155,
+       "y": 271,
+       "w": 59,
+       "h": 134
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 77,
+       "y": 360,
+       "w": 123,
+       "h": 52
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 47,
+       "y": 368,
+       "w": 75,
+       "h": 50
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 50,
+       "y": 276,
+       "w": 119,
+       "h": 74
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 47,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 33,
+       "y": 271,
+       "w": 59,
+       "h": 63
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 148,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 183,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 175,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 90,
+       "y": 419,
+       "w": 111,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 78,
+       "y": 514,
+       "w": 73,
+       "h": 91
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 572,
+       "w": 65,
+       "h": 33
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 13,
+       "y": 1,
+       "w": 329,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 28,
+       "y": 276,
+       "w": 319,
+       "h": 408
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       150.0,
+       272.0
+      ],
+      "tronco": [
+       150.0,
+       272.0
+      ],
+      "bracoB": [
+       190.0,
+       295.0
+      ],
+      "antebracoB": [
+       180.0,
+       380.0
+      ],
+      "maoB": [
+       98.0,
+       392.0
+      ],
+      "bracoA": [
+       145.0,
+       300.0
+      ],
+      "antebracoA": [
+       73.0,
+       325.0
+      ],
+      "maoA": [
+       68.0,
+       312.0
+      ],
+      "coxaB": [
+       185.0,
+       455.0
+      ],
+      "canelaB": [
+       210.0,
+       560.0
+      ],
+      "peB": [
+       225.0,
+       610.0
+      ],
+      "coxaA": [
+       165.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       540.0
+      ],
+      "peA": [
+       105.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      360,
+      684
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 85,
+       "y": 276,
+       "w": 89,
+       "h": 113
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 75,
+       "y": 345,
+       "w": 55,
+       "h": 55
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 70,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 51,
+       "y": 300,
+       "w": 64,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 35,
+       "y": 281,
+       "w": 61,
+       "h": 64
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 173,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 529,
+       "w": 67,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 225,
+       "y": 581,
+       "w": 49,
+       "h": 44
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 105,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 95,
+       "y": 601,
+       "w": 65,
+       "h": 83
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 8,
+       "y": 0,
+       "w": 344,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 8,
+       "y": 279,
+       "w": 342,
+       "h": 405
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoB": [
+       150.0,
+       300.0
+      ],
+      "antebracoB": [
+       110.0,
+       365.0
+      ],
+      "bracoA": [
+       155.0,
+       290.0
+      ],
+      "antebracoA": [
+       95.0,
+       330.0
+      ],
+      "maoA": [
+       72.0,
+       320.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       250.0,
+       605.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       142.0,
+       560.0
+      ],
+      "peA": [
+       136.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "humano-m": {
+   "raca": "humano",
+   "sexo": "m",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 6,
+       "y": 264,
+       "w": 126,
+       "h": 131
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 10,
+       "y": 346,
+       "w": 85,
+       "h": 75
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 48,
+       "y": 374,
+       "w": 95,
+       "h": 63
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 249,
+       "y": 249,
+       "w": 128,
+       "h": 128
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 283,
+       "y": 303,
+       "w": 90,
+       "h": 70
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 281,
+       "w": 54,
+       "h": 69
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 62,
+       "y": 452,
+       "w": 92,
+       "h": 147
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 52,
+       "y": 532,
+       "w": 77,
+       "h": 102
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 54,
+       "y": 579,
+       "w": 53,
+       "h": 98
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 207,
+       "y": 452,
+       "w": 104,
+       "h": 132
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 237,
+       "y": 517,
+       "w": 64,
+       "h": 112
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 239,
+       "y": 574,
+       "w": 106,
+       "h": 78
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 35,
+       "y": 0,
+       "w": 310,
+       "h": 289
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 289,
+       "w": 382,
+       "h": 408
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       190.0,
+       285.0
+      ],
+      "tronco": [
+       190.0,
+       285.0
+      ],
+      "bracoA": [
+       105.0,
+       290.0
+      ],
+      "antebracoA": [
+       32.0,
+       368.0
+      ],
+      "maoA": [
+       72.0,
+       398.0
+      ],
+      "bracoB": [
+       275.0,
+       275.0
+      ],
+      "antebracoB": [
+       350.0,
+       350.0
+      ],
+      "maoB": [
+       305.0,
+       325.0
+      ],
+      "coxaA": [
+       115.0,
+       490.0
+      ],
+      "canelaA": [
+       100.0,
+       560.0
+      ],
+      "peA": [
+       80.0,
+       605.0
+      ],
+      "coxaB": [
+       245.0,
+       490.0
+      ],
+      "canelaB": [
+       272.0,
+       545.0
+      ],
+      "peB": [
+       265.0,
+       600.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 71,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 75,
+       "y": 325,
+       "w": 96,
+       "h": 88
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 126,
+       "y": 368,
+       "w": 71,
+       "h": 75
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 172,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 290,
+       "y": 315,
+       "w": 76,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 286,
+       "y": 281,
+       "w": 57,
+       "h": 79
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 64,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 54,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 154,
+       "y": 407,
+       "w": 158,
+       "h": 155
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 224,
+       "y": 499,
+       "w": 83,
+       "h": 88
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 226,
+       "y": 536,
+       "w": 99,
+       "h": 79
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 42,
+       "y": 5,
+       "w": 306,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 9,
+       "y": 272,
+       "w": 363,
+       "h": 425
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       95.0,
+       345.0
+      ],
+      "maoA": [
+       150.0,
+       392.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       345.0,
+       345.0
+      ],
+      "maoB": [
+       310.0,
+       335.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       190.0,
+       443.0
+      ],
+      "canelaB": [
+       280.0,
+       525.0
+      ],
+      "peB": [
+       250.0,
+       560.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 101,
+       "y": 276,
+       "w": 74,
+       "h": 144
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 105,
+       "y": 375,
+       "w": 186,
+       "h": 56
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 246,
+       "y": 386,
+       "w": 59,
+       "h": 58
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 73
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 53
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 71,
+       "h": 81
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 233,
+       "y": 572,
+       "w": 68,
+       "h": 22
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 40,
+       "y": 3,
+       "w": 294,
+       "h": 273
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 51,
+       "y": 276,
+       "w": 290,
+       "h": 421
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       150.0,
+       300.0
+      ],
+      "antebracoA": [
+       125.0,
+       395.0
+      ],
+      "maoA": [
+       270.0,
+       410.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 88,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 79,
+       "h": 59
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 108,
+       "h": 88
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 300,
+       "w": 63,
+       "h": 50
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 281,
+       "w": 59,
+       "h": 56
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 53,
+       "h": 94
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 46,
+       "h": 45
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 192,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 37,
+       "y": 3,
+       "w": 289,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 23,
+       "y": 279,
+       "w": 335,
+       "h": 418
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 31,
+       "y": 261,
+       "w": 104,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 35,
+       "y": 330,
+       "w": 61,
+       "h": 84
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 51,
+       "y": 371,
+       "w": 74,
+       "h": 58
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 104,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 265,
+       "y": 335,
+       "w": 56,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 276,
+       "y": 346,
+       "w": 71,
+       "h": 57
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 188
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 529,
+       "w": 73,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 56,
+       "h": 78
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 188
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 211,
+       "y": 529,
+       "w": 71,
+       "h": 108
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 237,
+       "y": 586,
+       "w": 63,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 58,
+       "y": 9,
+       "w": 287,
+       "h": 265
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 16,
+       "y": 274,
+       "w": 349,
+       "h": 423
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       110.0,
+       285.0
+      ],
+      "antebracoA": [
+       55.0,
+       350.0
+      ],
+      "maoA": [
+       75.0,
+       395.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       285.0,
+       355.0
+      ],
+      "maoB": [
+       300.0,
+       370.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 229,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 211,
+       "y": 325,
+       "w": 96,
+       "h": 88
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 185,
+       "y": 368,
+       "w": 71,
+       "h": 75
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 12,
+       "y": 254,
+       "w": 172,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 16,
+       "y": 315,
+       "w": 76,
+       "h": 51
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 39,
+       "y": 281,
+       "w": 57,
+       "h": 79
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 217,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 255,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 267,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 70,
+       "y": 407,
+       "w": 158,
+       "h": 155
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 75,
+       "y": 499,
+       "w": 83,
+       "h": 88
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 57,
+       "y": 536,
+       "w": 99,
+       "h": 79
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 34,
+       "y": 5,
+       "w": 306,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 10,
+       "y": 272,
+       "w": 363,
+       "h": 425
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       160.0,
+       268.0
+      ],
+      "tronco": [
+       160.0,
+       268.0
+      ],
+      "bracoB": [
+       254.0,
+       283.0
+      ],
+      "antebracoB": [
+       287.0,
+       345.0
+      ],
+      "maoB": [
+       232.0,
+       392.0
+      ],
+      "bracoA": [
+       160.0,
+       278.0
+      ],
+      "antebracoA": [
+       37.0,
+       345.0
+      ],
+      "maoA": [
+       72.0,
+       335.0
+      ],
+      "coxaB": [
+       254.0,
+       443.0
+      ],
+      "canelaB": [
+       282.0,
+       515.0
+      ],
+      "peB": [
+       302.0,
+       580.0
+      ],
+      "coxaA": [
+       192.0,
+       443.0
+      ],
+      "canelaA": [
+       102.0,
+       525.0
+      ],
+      "peA": [
+       132.0,
+       560.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 207,
+       "y": 276,
+       "w": 74,
+       "h": 144
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 91,
+       "y": 375,
+       "w": 186,
+       "h": 56
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 77,
+       "y": 386,
+       "w": 59,
+       "h": 58
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 70,
+       "y": 276,
+       "w": 121,
+       "h": 73
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 69,
+       "y": 292,
+       "w": 46,
+       "h": 53
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 55,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 170,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 205,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 197,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 110,
+       "y": 419,
+       "w": 113,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 102,
+       "y": 514,
+       "w": 71,
+       "h": 81
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 81,
+       "y": 572,
+       "w": 68,
+       "h": 22
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 48,
+       "y": 3,
+       "w": 294,
+       "h": 273
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 41,
+       "y": 276,
+       "w": 290,
+       "h": 421
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       172.0,
+       272.0
+      ],
+      "tronco": [
+       172.0,
+       272.0
+      ],
+      "bracoB": [
+       232.0,
+       300.0
+      ],
+      "antebracoB": [
+       257.0,
+       395.0
+      ],
+      "maoB": [
+       112.0,
+       410.0
+      ],
+      "bracoA": [
+       167.0,
+       300.0
+      ],
+      "antebracoA": [
+       95.0,
+       325.0
+      ],
+      "maoA": [
+       90.0,
+       312.0
+      ],
+      "coxaB": [
+       207.0,
+       455.0
+      ],
+      "canelaB": [
+       232.0,
+       560.0
+      ],
+      "peB": [
+       247.0,
+       610.0
+      ],
+      "coxaA": [
+       187.0,
+       455.0
+      ],
+      "canelaA": [
+       147.0,
+       540.0
+      ],
+      "peA": [
+       127.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      382,
+      697
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 108,
+       "y": 276,
+       "w": 88,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 76,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 42,
+       "y": 386,
+       "w": 79,
+       "h": 59
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 93,
+       "y": 266,
+       "w": 108,
+       "h": 88
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 74,
+       "y": 300,
+       "w": 63,
+       "h": 50
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 59,
+       "y": 281,
+       "w": 59,
+       "h": 56
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 195,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 245,
+       "y": 529,
+       "w": 53,
+       "h": 94
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 250,
+       "y": 581,
+       "w": 46,
+       "h": 45
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 127,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 131,
+       "y": 534,
+       "w": 59,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 117,
+       "y": 601,
+       "w": 65,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 56,
+       "y": 3,
+       "w": 289,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 24,
+       "y": 279,
+       "w": 335,
+       "h": 418
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       202.0,
+       275.0
+      ],
+      "tronco": [
+       202.0,
+       275.0
+      ],
+      "bracoB": [
+       172.0,
+       300.0
+      ],
+      "antebracoB": [
+       132.0,
+       365.0
+      ],
+      "maoB": [
+       97.0,
+       410.0
+      ],
+      "bracoA": [
+       177.0,
+       290.0
+      ],
+      "antebracoA": [
+       117.0,
+       330.0
+      ],
+      "maoA": [
+       94.0,
+       320.0
+      ],
+      "coxaB": [
+       232.0,
+       455.0
+      ],
+      "canelaB": [
+       257.0,
+       555.0
+      ],
+      "peB": [
+       272.0,
+       605.0
+      ],
+      "coxaA": [
+       172.0,
+       455.0
+      ],
+      "canelaA": [
+       164.0,
+       560.0
+      ],
+      "peA": [
+       158.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "orc-f": {
+   "raca": "orc",
+   "sexo": "f",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 15,
+       "y": 260,
+       "w": 111,
+       "h": 156
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 19,
+       "y": 359,
+       "w": 78,
+       "h": 73
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 42,
+       "y": 377,
+       "w": 102,
+       "h": 82
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 245,
+       "y": 270,
+       "w": 130,
+       "h": 136
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 279,
+       "y": 319,
+       "w": 92,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 294,
+       "w": 70,
+       "h": 80
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 56,
+       "y": 446,
+       "w": 129,
+       "h": 159
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 43,
+       "y": 528,
+       "w": 90,
+       "h": 100
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 42,
+       "y": 567,
+       "w": 62,
+       "h": 112
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 192,
+       "y": 446,
+       "w": 118,
+       "h": 149
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 230,
+       "y": 518,
+       "w": 68,
+       "h": 100
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 234,
+       "y": 557,
+       "w": 100,
+       "h": 84
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 13,
+       "y": 11,
+       "w": 357,
+       "h": 291
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 302,
+       "w": 382,
+       "h": 384
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       195.0,
+       298.0
+      ],
+      "tronco": [
+       195.0,
+       298.0
+      ],
+      "bracoA": [
+       95.0,
+       290.0
+      ],
+      "antebracoA": [
+       45.0,
+       385.0
+      ],
+      "maoA": [
+       70.0,
+       405.0
+      ],
+      "bracoB": [
+       275.0,
+       300.0
+      ],
+      "antebracoB": [
+       345.0,
+       380.0
+      ],
+      "maoB": [
+       305.0,
+       345.0
+      ],
+      "coxaA": [
+       140.0,
+       490.0
+      ],
+      "canelaA": [
+       100.0,
+       560.0
+      ],
+      "peA": [
+       75.0,
+       595.0
+      ],
+      "coxaB": [
+       235.0,
+       490.0
+      ],
+      "canelaB": [
+       265.0,
+       550.0
+      ],
+      "peB": [
+       262.0,
+       585.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 71,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 75,
+       "y": 325,
+       "w": 71,
+       "h": 106
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 101,
+       "y": 386,
+       "w": 94,
+       "h": 69
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 107,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 260,
+       "y": 302,
+       "w": 51,
+       "h": 64
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 266,
+       "y": 276,
+       "w": 69,
+       "h": 71
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 64,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 54,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 196,
+       "y": 474,
+       "w": 53,
+       "h": 96
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 205,
+       "y": 519,
+       "w": 82,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 17,
+       "y": 2,
+       "w": 333,
+       "h": 270
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 17,
+       "y": 272,
+       "w": 348,
+       "h": 414
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       128.0,
+       283.0
+      ],
+      "antebracoA": [
+       95.0,
+       345.0
+      ],
+      "maoA": [
+       125.0,
+       410.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       280.0,
+       345.0
+      ],
+      "maoB": [
+       290.0,
+       322.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       222.0,
+       500.0
+      ],
+      "peB": [
+       218.0,
+       543.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 136,
+       "y": 276,
+       "w": 74,
+       "h": 159
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 140,
+       "y": 390,
+       "w": 136,
+       "h": 41
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 231,
+       "y": 386,
+       "w": 94,
+       "h": 64
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 268,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 112,
+       "h": 158
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 69,
+       "h": 87
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 231,
+       "y": 572,
+       "w": 50,
+       "h": 29
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 24,
+       "y": 1,
+       "w": 333,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 44,
+       "y": 276,
+       "w": 310,
+       "h": 410
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       185.0,
+       300.0
+      ],
+      "antebracoA": [
+       160.0,
+       410.0
+      ],
+      "maoA": [
+       255.0,
+       410.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       292.0,
+       312.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ],
+      "peB": [
+       255.0,
+       600.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 64,
+       "h": 54
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 301,
+       "w": 64,
+       "h": 50
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 264,
+       "y": 284,
+       "w": 61,
+       "h": 61
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 84,
+       "y": 529,
+       "w": 67,
+       "h": 87
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 86,
+       "y": 581,
+       "w": 48,
+       "h": 35
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 202,
+       "y": 534,
+       "w": 49,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 205,
+       "y": 601,
+       "w": 60,
+       "h": 85
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 16,
+       "y": 0,
+       "w": 336,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 14,
+       "y": 279,
+       "w": 353,
+       "h": 406
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       288.0,
+       320.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "peA": [
+       110.0,
+       605.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 20,
+       "y": 281,
+       "w": 80,
+       "h": 94
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 24,
+       "y": 330,
+       "w": 51,
+       "h": 83
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 30,
+       "y": 368,
+       "w": 57,
+       "h": 60
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 206,
+       "y": 276,
+       "w": 104,
+       "h": 104
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 265,
+       "y": 335,
+       "w": 61,
+       "h": 71
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 281,
+       "y": 361,
+       "w": 66,
+       "h": 56
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 188
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 69,
+       "y": 529,
+       "w": 73,
+       "h": 108
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 64,
+       "y": 586,
+       "w": 55,
+       "h": 89
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 93,
+       "h": 186
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 218,
+       "y": 529,
+       "w": 64,
+       "h": 106
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 245,
+       "y": 586,
+       "w": 55,
+       "h": 89
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 29,
+       "y": 13,
+       "w": 330,
+       "h": 261
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 6,
+       "y": 274,
+       "w": 370,
+       "h": 412
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       75.0,
+       305.0
+      ],
+      "antebracoA": [
+       44.0,
+       350.0
+      ],
+      "maoA": [
+       54.0,
+       392.0
+      ],
+      "bracoB": [
+       230.0,
+       300.0
+      ],
+      "antebracoB": [
+       285.0,
+       355.0
+      ],
+      "maoB": [
+       305.0,
+       385.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "canelaB": [
+       235.0,
+       555.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 229,
+       "y": 259,
+       "w": 82,
+       "h": 111
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 236,
+       "y": 325,
+       "w": 71,
+       "h": 106
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 187,
+       "y": 386,
+       "w": 94,
+       "h": 69
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 77,
+       "y": 254,
+       "w": 107,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 71,
+       "y": 302,
+       "w": 51,
+       "h": 64
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 47,
+       "y": 276,
+       "w": 69,
+       "h": 71
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 217,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 255,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 267,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 123,
+       "y": 407,
+       "w": 112,
+       "h": 130
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 133,
+       "y": 474,
+       "w": 53,
+       "h": 96
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 95,
+       "y": 519,
+       "w": 82,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 32,
+       "y": 2,
+       "w": 333,
+       "h": 270
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 17,
+       "y": 272,
+       "w": 348,
+       "h": 414
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       160.0,
+       268.0
+      ],
+      "tronco": [
+       160.0,
+       268.0
+      ],
+      "bracoB": [
+       254.0,
+       283.0
+      ],
+      "antebracoB": [
+       287.0,
+       345.0
+      ],
+      "maoB": [
+       257.0,
+       410.0
+      ],
+      "bracoA": [
+       160.0,
+       278.0
+      ],
+      "antebracoA": [
+       102.0,
+       345.0
+      ],
+      "maoA": [
+       92.0,
+       322.0
+      ],
+      "coxaB": [
+       254.0,
+       443.0
+      ],
+      "canelaB": [
+       282.0,
+       515.0
+      ],
+      "peB": [
+       302.0,
+       580.0
+      ],
+      "coxaA": [
+       199.0,
+       443.0
+      ],
+      "canelaA": [
+       160.0,
+       500.0
+      ],
+      "peA": [
+       164.0,
+       543.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 172,
+       "y": 276,
+       "w": 74,
+       "h": 159
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 106,
+       "y": 390,
+       "w": 136,
+       "h": 41
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 57,
+       "y": 386,
+       "w": 94,
+       "h": 64
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 70,
+       "y": 276,
+       "w": 121,
+       "h": 74
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 69,
+       "y": 292,
+       "w": 46,
+       "h": 54
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 55,
+       "y": 271,
+       "w": 59,
+       "h": 66
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 170,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 205,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 197,
+       "y": 586,
+       "w": 74,
+       "h": 89
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 111,
+       "y": 419,
+       "w": 112,
+       "h": 158
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 104,
+       "y": 514,
+       "w": 69,
+       "h": 87
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 101,
+       "y": 572,
+       "w": 50,
+       "h": 29
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 25,
+       "y": 1,
+       "w": 333,
+       "h": 275
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 28,
+       "y": 276,
+       "w": 310,
+       "h": 410
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       172.0,
+       272.0
+      ],
+      "tronco": [
+       172.0,
+       272.0
+      ],
+      "bracoB": [
+       197.0,
+       300.0
+      ],
+      "antebracoB": [
+       222.0,
+       410.0
+      ],
+      "maoB": [
+       127.0,
+       410.0
+      ],
+      "bracoA": [
+       167.0,
+       300.0
+      ],
+      "antebracoA": [
+       95.0,
+       325.0
+      ],
+      "maoA": [
+       90.0,
+       312.0
+      ],
+      "coxaB": [
+       207.0,
+       455.0
+      ],
+      "canelaB": [
+       232.0,
+       560.0
+      ],
+      "peB": [
+       247.0,
+       610.0
+      ],
+      "coxaA": [
+       187.0,
+       455.0
+      ],
+      "canelaA": [
+       147.0,
+       540.0
+      ],
+      "peA": [
+       127.0,
+       600.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      382,
+      686
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 107,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 76,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 57,
+       "y": 386,
+       "w": 64,
+       "h": 54
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 92,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 73,
+       "y": 301,
+       "w": 64,
+       "h": 50
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 57,
+       "y": 284,
+       "w": 61,
+       "h": 61
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 195,
+       "y": 419,
+       "w": 98,
+       "h": 173
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 231,
+       "y": 529,
+       "w": 67,
+       "h": 87
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 248,
+       "y": 581,
+       "w": 48,
+       "h": 35
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 127,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 131,
+       "y": 534,
+       "w": 49,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 117,
+       "y": 601,
+       "w": 60,
+       "h": 85
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 30,
+       "y": 0,
+       "w": 336,
+       "h": 279
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 15,
+       "y": 279,
+       "w": 353,
+       "h": 406
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       202.0,
+       275.0
+      ],
+      "tronco": [
+       202.0,
+       275.0
+      ],
+      "bracoB": [
+       172.0,
+       300.0
+      ],
+      "antebracoB": [
+       132.0,
+       365.0
+      ],
+      "maoB": [
+       97.0,
+       410.0
+      ],
+      "bracoA": [
+       177.0,
+       290.0
+      ],
+      "antebracoA": [
+       117.0,
+       330.0
+      ],
+      "maoA": [
+       94.0,
+       320.0
+      ],
+      "coxaB": [
+       232.0,
+       455.0
+      ],
+      "canelaB": [
+       257.0,
+       555.0
+      ],
+      "peB": [
+       272.0,
+       605.0
+      ],
+      "coxaA": [
+       172.0,
+       455.0
+      ],
+      "canelaA": [
+       164.0,
+       560.0
+      ],
+      "peA": [
+       158.0,
+       625.0
+      ]
+     }
+    }
+   }
+  },
+  "orc-m": {
+   "raca": "orc",
+   "sexo": "m",
+   "vistas": {
+    "01-frente": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 2,
+       "y": 206,
+       "w": 128,
+       "h": 159
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 7,
+       "y": 302,
+       "w": 107,
+       "h": 72
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 55,
+       "y": 285,
+       "w": 111,
+       "h": 91
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 296,
+       "y": 196,
+       "w": 133,
+       "h": 184
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 277,
+       "y": 317,
+       "w": 147,
+       "h": 92
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 275,
+       "y": 350,
+       "w": 86,
+       "h": 86
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 54,
+       "y": 439,
+       "w": 118,
+       "h": 148
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 51,
+       "y": 506,
+       "w": 84,
+       "h": 114
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 45,
+       "y": 555,
+       "w": 71,
+       "h": 101
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 244,
+       "y": 434,
+       "w": 108,
+       "h": 143
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 266,
+       "y": 496,
+       "w": 74,
+       "h": 104
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 270,
+       "y": 535,
+       "w": 96,
+       "h": 81
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 5,
+       "y": 12,
+       "w": 412,
+       "h": 292
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 0,
+       "y": 304,
+       "w": 430,
+       "h": 366
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       300.0
+      ],
+      "tronco": [
+       210.0,
+       300.0
+      ],
+      "bracoA": [
+       95.0,
+       240.0
+      ],
+      "antebracoA": [
+       35.0,
+       330.0
+      ],
+      "maoA": [
+       85.0,
+       345.0
+      ],
+      "bracoB": [
+       330.0,
+       230.0
+      ],
+      "antebracoB": [
+       395.0,
+       345.0
+      ],
+      "maoB": [
+       305.0,
+       380.0
+      ],
+      "coxaA": [
+       125.0,
+       485.0
+      ],
+      "canelaA": [
+       100.0,
+       540.0
+      ],
+      "peA": [
+       85.0,
+       585.0
+      ],
+      "coxaB": [
+       290.0,
+       480.0
+      ],
+      "canelaB": [
+       305.0,
+       530.0
+      ],
+      "peB": [
+       300.0,
+       565.0
+      ]
+     }
+    },
+    "02-diag-frente-direita": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 18,
+       "y": 226,
+       "w": 102,
+       "h": 159
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 22,
+       "y": 340,
+       "w": 119,
+       "h": 81
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 96,
+       "y": 376,
+       "w": 109,
+       "h": 61
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 198,
+       "y": 254,
+       "w": 127,
+       "h": 116
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 280,
+       "y": 280,
+       "w": 81,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 316,
+       "y": 246,
+       "w": 69,
+       "h": 79
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 64,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 54,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 56,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 147,
+       "y": 407,
+       "w": 150,
+       "h": 110
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 236,
+       "y": 454,
+       "w": 71,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 256,
+       "y": 506,
+       "w": 119,
+       "h": 61
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 32,
+       "y": 5,
+       "w": 379,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 14,
+       "y": 272,
+       "w": 401,
+       "h": 398
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       222.0,
+       268.0
+      ],
+      "tronco": [
+       222.0,
+       268.0
+      ],
+      "bracoA": [
+       95.0,
+       250.0
+      ],
+      "antebracoA": [
+       42.0,
+       360.0
+      ],
+      "maoA": [
+       120.0,
+       400.0
+      ],
+      "bracoB": [
+       222.0,
+       278.0
+      ],
+      "antebracoB": [
+       300.0,
+       345.0
+      ],
+      "maoB": [
+       340.0,
+       300.0
+      ],
+      "coxaA": [
+       128.0,
+       443.0
+      ],
+      "canelaA": [
+       100.0,
+       515.0
+      ],
+      "peA": [
+       80.0,
+       580.0
+      ],
+      "coxaB": [
+       183.0,
+       443.0
+      ],
+      "canelaB": [
+       260.0,
+       480.0
+      ],
+      "peB": [
+       280.0,
+       530.0
+      ]
+     }
+    },
+    "03-lado-direita": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 96,
+       "y": 251,
+       "w": 89,
+       "h": 179
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 100,
+       "y": 385,
+       "w": 181,
+       "h": 46
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 236,
+       "y": 386,
+       "w": 85,
+       "h": 59
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 191,
+       "y": 276,
+       "w": 121,
+       "h": 69
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 267,
+       "y": 280,
+       "w": 59,
+       "h": 64
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 281,
+       "y": 241,
+       "w": 79,
+       "h": 84
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 114,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 109,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 111,
+       "y": 586,
+       "w": 74,
+       "h": 84
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 159,
+       "y": 419,
+       "w": 113,
+       "h": 132
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 209,
+       "y": 514,
+       "w": 57,
+       "h": 36
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 63,
+       "y": 0,
+       "w": 309,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 57,
+       "y": 276,
+       "w": 315,
+       "h": 394
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       210.0,
+       272.0
+      ],
+      "tronco": [
+       210.0,
+       272.0
+      ],
+      "bracoA": [
+       160.0,
+       275.0
+      ],
+      "antebracoA": [
+       120.0,
+       405.0
+      ],
+      "maoA": [
+       260.0,
+       410.0
+      ],
+      "bracoB": [
+       215.0,
+       300.0
+      ],
+      "antebracoB": [
+       287.0,
+       325.0
+      ],
+      "maoB": [
+       305.0,
+       300.0
+      ],
+      "coxaA": [
+       175.0,
+       455.0
+      ],
+      "canelaA": [
+       150.0,
+       560.0
+      ],
+      "peA": [
+       135.0,
+       610.0
+      ],
+      "coxaB": [
+       195.0,
+       455.0
+      ],
+      "canelaB": [
+       235.0,
+       540.0
+      ]
+     }
+    },
+    "04-diag-costas-direita": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 186,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 230,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 261,
+       "y": 386,
+       "w": 79,
+       "h": 55
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 181,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 245,
+       "y": 285,
+       "w": 86,
+       "h": 66
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 286,
+       "y": 244,
+       "w": 79,
+       "h": 86
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 89,
+       "y": 419,
+       "w": 98,
+       "h": 150
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 94,
+       "y": 529,
+       "w": 48,
+       "h": 40
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 174,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 193,
+       "y": 534,
+       "w": 58,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 200,
+       "y": 601,
+       "w": 65,
+       "h": 69
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 30,
+       "y": 6,
+       "w": 370,
+       "h": 273
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 30,
+       "y": 279,
+       "w": 369,
+       "h": 389
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       275.0
+      ],
+      "tronco": [
+       180.0,
+       275.0
+      ],
+      "bracoA": [
+       210.0,
+       300.0
+      ],
+      "antebracoA": [
+       250.0,
+       365.0
+      ],
+      "maoA": [
+       285.0,
+       410.0
+      ],
+      "bracoB": [
+       205.0,
+       290.0
+      ],
+      "antebracoB": [
+       265.0,
+       330.0
+      ],
+      "maoB": [
+       310.0,
+       305.0
+      ],
+      "coxaA": [
+       150.0,
+       455.0
+      ],
+      "canelaA": [
+       125.0,
+       555.0
+      ],
+      "coxaB": [
+       210.0,
+       455.0
+      ],
+      "canelaB": [
+       218.0,
+       560.0
+      ],
+      "peB": [
+       224.0,
+       625.0
+      ]
+     }
+    },
+    "05-costas": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 16,
+       "y": 216,
+       "w": 124,
+       "h": 139
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 20,
+       "y": 310,
+       "w": 56,
+       "h": 76
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 31,
+       "y": 341,
+       "w": 64,
+       "h": 54
+      },
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 256,
+       "y": 241,
+       "w": 94,
+       "h": 149
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 305,
+       "y": 345,
+       "w": 66,
+       "h": 51
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 326,
+       "y": 351,
+       "w": 69,
+       "h": 51
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 79,
+       "y": 404,
+       "w": 108,
+       "h": 188
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 70,
+       "y": 529,
+       "w": 72,
+       "h": 101
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 71,
+       "y": 586,
+       "w": 49,
+       "h": 44
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 179,
+       "y": 404,
+       "w": 92,
+       "h": 141
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 285,
+       "y": 620,
+       "w": 15,
+       "h": 39
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 25,
+       "y": 7,
+       "w": 372,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 7,
+       "y": 274,
+       "w": 416,
+       "h": 396
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       180.0,
+       270.0
+      ],
+      "tronco": [
+       180.0,
+       270.0
+      ],
+      "bracoA": [
+       115.0,
+       240.0
+      ],
+      "antebracoA": [
+       40.0,
+       330.0
+      ],
+      "maoA": [
+       55.0,
+       365.0
+      ],
+      "bracoB": [
+       280.0,
+       265.0
+      ],
+      "antebracoB": [
+       325.0,
+       365.0
+      ],
+      "maoB": [
+       350.0,
+       375.0
+      ],
+      "coxaA": [
+       150.0,
+       440.0
+      ],
+      "canelaA": [
+       115.0,
+       555.0
+      ],
+      "peA": [
+       95.0,
+       610.0
+      ],
+      "coxaB": [
+       215.0,
+       440.0
+      ],
+      "peB": [
+       255.0,
+       610.0
+      ]
+     }
+    },
+    "06-diag-frente-esquerda": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 310,
+       "y": 226,
+       "w": 102,
+       "h": 159
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 289,
+       "y": 340,
+       "w": 119,
+       "h": 81
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 225,
+       "y": 376,
+       "w": 109,
+       "h": 61
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 105,
+       "y": 254,
+       "w": 127,
+       "h": 116
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 69,
+       "y": 280,
+       "w": 81,
+       "h": 86
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 45,
+       "y": 246,
+       "w": 69,
+       "h": 79
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 265,
+       "y": 407,
+       "w": 101,
+       "h": 145
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 303,
+       "y": 489,
+       "w": 73,
+       "h": 118
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 315,
+       "y": 556,
+       "w": 59,
+       "h": 107
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 133,
+       "y": 407,
+       "w": 150,
+       "h": 110
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 123,
+       "y": 454,
+       "w": 71,
+       "h": 103
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 55,
+       "y": 506,
+       "w": 119,
+       "h": 61
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 19,
+       "y": 5,
+       "w": 379,
+       "h": 267
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 15,
+       "y": 272,
+       "w": 401,
+       "h": 398
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       208.0,
+       268.0
+      ],
+      "tronco": [
+       208.0,
+       268.0
+      ],
+      "bracoB": [
+       335.0,
+       250.0
+      ],
+      "antebracoB": [
+       388.0,
+       360.0
+      ],
+      "maoB": [
+       310.0,
+       400.0
+      ],
+      "bracoA": [
+       208.0,
+       278.0
+      ],
+      "antebracoA": [
+       130.0,
+       345.0
+      ],
+      "maoA": [
+       90.0,
+       300.0
+      ],
+      "coxaB": [
+       302.0,
+       443.0
+      ],
+      "canelaB": [
+       330.0,
+       515.0
+      ],
+      "peB": [
+       350.0,
+       580.0
+      ],
+      "coxaA": [
+       247.0,
+       443.0
+      ],
+      "canelaA": [
+       170.0,
+       480.0
+      ],
+      "peA": [
+       150.0,
+       530.0
+      ]
+     }
+    },
+    "07-lado-esquerda": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 245,
+       "y": 251,
+       "w": 89,
+       "h": 179
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 149,
+       "y": 385,
+       "w": 181,
+       "h": 46
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 109,
+       "y": 386,
+       "w": 85,
+       "h": 59
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 118,
+       "y": 276,
+       "w": 121,
+       "h": 69
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 104,
+       "y": 280,
+       "w": 59,
+       "h": 64
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 70,
+       "y": 241,
+       "w": 79,
+       "h": 84
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 218,
+       "y": 419,
+       "w": 98,
+       "h": 178
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 253,
+       "y": 534,
+       "w": 68,
+       "h": 103
+      },
+      "peB": {
+       "arq": "peB.png",
+       "x": 245,
+       "y": 586,
+       "w": 74,
+       "h": 84
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 158,
+       "y": 419,
+       "w": 113,
+       "h": 132
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 164,
+       "y": 514,
+       "w": 57,
+       "h": 36
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 58,
+       "y": 0,
+       "w": 309,
+       "h": 276
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 58,
+       "y": 276,
+       "w": 315,
+       "h": 394
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       220.0,
+       272.0
+      ],
+      "tronco": [
+       220.0,
+       272.0
+      ],
+      "bracoB": [
+       270.0,
+       275.0
+      ],
+      "antebracoB": [
+       310.0,
+       405.0
+      ],
+      "maoB": [
+       170.0,
+       410.0
+      ],
+      "bracoA": [
+       215.0,
+       300.0
+      ],
+      "antebracoA": [
+       143.0,
+       325.0
+      ],
+      "maoA": [
+       125.0,
+       300.0
+      ],
+      "coxaB": [
+       255.0,
+       455.0
+      ],
+      "canelaB": [
+       280.0,
+       560.0
+      ],
+      "peB": [
+       295.0,
+       610.0
+      ],
+      "coxaA": [
+       235.0,
+       455.0
+      ],
+      "canelaA": [
+       195.0,
+       540.0
+      ]
+     }
+    },
+    "08-diag-costas-esquerda": {
+     "cell": [
+      430,
+      670
+     ],
+     "pecas": {
+      "bracoB": {
+       "arq": "bracoB.png",
+       "x": 155,
+       "y": 276,
+       "w": 89,
+       "h": 114
+      },
+      "antebracoB": {
+       "arq": "antebracoB.png",
+       "x": 124,
+       "y": 345,
+       "w": 76,
+       "h": 86
+      },
+      "maoB": {
+       "arq": "maoB.png",
+       "x": 90,
+       "y": 386,
+       "w": 79,
+       "h": 55
+      },
+      "bracoA": {
+       "arq": "bracoA.png",
+       "x": 140,
+       "y": 266,
+       "w": 109,
+       "h": 89
+      },
+      "antebracoA": {
+       "arq": "antebracoA.png",
+       "x": 99,
+       "y": 285,
+       "w": 86,
+       "h": 66
+      },
+      "maoA": {
+       "arq": "maoA.png",
+       "x": 65,
+       "y": 244,
+       "w": 79,
+       "h": 86
+      },
+      "coxaB": {
+       "arq": "coxaB.png",
+       "x": 243,
+       "y": 419,
+       "w": 98,
+       "h": 150
+      },
+      "canelaB": {
+       "arq": "canelaB.png",
+       "x": 288,
+       "y": 529,
+       "w": 48,
+       "h": 40
+      },
+      "coxaA": {
+       "arq": "coxaA.png",
+       "x": 175,
+       "y": 419,
+       "w": 81,
+       "h": 178
+      },
+      "canelaA": {
+       "arq": "canelaA.png",
+       "x": 179,
+       "y": 534,
+       "w": 58,
+       "h": 118
+      },
+      "peA": {
+       "arq": "peA.png",
+       "x": 165,
+       "y": 601,
+       "w": 65,
+       "h": 69
+      },
+      "cabeca": {
+       "arq": "cabeca.png",
+       "x": 30,
+       "y": 6,
+       "w": 370,
+       "h": 273
+      },
+      "tronco": {
+       "arq": "tronco.png",
+       "x": 31,
+       "y": 279,
+       "w": 369,
+       "h": 389
+      }
+     },
+     "pivos": {
+      "cabeca": [
+       250.0,
+       275.0
+      ],
+      "tronco": [
+       250.0,
+       275.0
+      ],
+      "bracoB": [
+       220.0,
+       300.0
+      ],
+      "antebracoB": [
+       180.0,
+       365.0
+      ],
+      "maoB": [
+       145.0,
+       410.0
+      ],
+      "bracoA": [
+       225.0,
+       290.0
+      ],
+      "antebracoA": [
+       165.0,
+       330.0
+      ],
+      "maoA": [
+       120.0,
+       305.0
+      ],
+      "coxaB": [
+       280.0,
+       455.0
+      ],
+      "canelaB": [
+       305.0,
+       555.0
+      ],
+      "coxaA": [
+       220.0,
+       455.0
+      ],
+      "canelaA": [
+       212.0,
+       560.0
+      ],
+      "peA": [
+       206.0,
+       625.0
+      ]
+     }
+    }
+   }
+  }
+ }
+}

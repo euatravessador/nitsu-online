@@ -1,0 +1,53 @@
+SONS DOS PODERES
+
+Cada poder toca o arquivo <id>.mp3 desta pasta quando é usado (mp3, ogg ou wav; sem arquivo = silêncio).
+Para trocar um som, substitua o arquivo com o mesmo nome. Não precisa mexer no código.
+
+Escolhi cada som pelo tipo e pelo nome do arquivo (corte, fogo, gelo, raio, arco...), sem ouvir um por um. Se algum não combinar, troque.
+
+Todos CC0 (domínio público), baixados do OpenGameArt: 80 CC0 RPG SFX (rubberduck), RPG Sound Pack, 100 CC0 SFX 1 e 2 e 50 CC0 Sci-Fi SFX (rubberduck),
+Owlish Media Sound Effects, Ice Spells, Dark Magic e Impact (qubodup). Arquivos originais em F:\ASSETS_3D\sons.
+
+pancada.mp3  Pancada de Mesa  <-  slam_02.ogg (pancada pesada)
+talho.mp3  Talho de Rodovia  <-  swing.wav (corte largo no ar)
+espetada.mp3  Espetada de Churrasco  <-  blade_02.ogg (lâmina que fura)
+giro.mp3  Giro de Garrafa  <-  swing3.wav (giro da arma)
+furacao.mp3  Furacão de Boteco  <-  sfx100v2_air_02.ogg (vento rodando)
+bate_estaca.mp3  Bate-Estaca  <-  slam_05.ogg (martelada no chão)
+chicote_fogo.mp3  Chicotada de Fogo  <-  spell_fire_03.ogg (estalo de fogo)
+terremoto.mp3  Terremoto do Valentão  <-  earthquake.wav (terra tremendo)
+espada_flamejante.mp3  Espada Flamejante  <-  spell_fire_05.ogg (lâmina pegando fogo)
+pisao_trator.mp3  Pisão do Trator  <-  explosion.ogg (estouro pesado)
+bola_fogo.mp3  Bola de Fogo  <-  spell_fire_01.ogg (bola de fogo)
+faisca.mp3  Faísca de Fogão  <-  spell_01.ogg (faísca mágica)
+raio_caipira.mp3  Raio Caipira  <-  sfx100v2_thunder_01.ogg (trovão/raio)
+sopro_gelado.mp3  Sopro Gelado  <-  coldsnap.wav (frio e gelo)
+bola_relampago.mp3  Bola Relâmpago  <-  retro_laser_02.ogg (descarga elétrica)
+selo_fogo.mp3  Selo de Fogo  <-  spell_fire_04.ogg (selo de fogo)
+aguaceiro.mp3  Aguaceiro de Fevereiro  <-  splash_01.ogg (água caindo)
+coluna_alem.mp3  Coluna do Além  <-  teleport_01.ogg (coluna de luz mágica)
+lingua_sogra.mp3  Língua de Sogra  <-  spell_fire_02.ogg (língua de fogo)
+mata.mp3  Mandinga da Mata  <-  creature_slime_03.ogg (força do mato, orgânico)
+estrela_cadente.mp3  Estrela Cadente  <-  magic1.wav (magia brilhante)
+chuva_brasas.mp3  Chuva de Brasas  <-  spell_fire_06.ogg (brasas caindo)
+estouro_breu.mp3  Estouro do Breu  <-  fout-01.flac (magia sombria)
+tiro_certeiro.mp3  Tiro Certeiro  <-  spring_04.ogg (corda do arco)
+tiro_mosquito.mp3  Tiro de Mosquito  <-  spring_01.ogg (tiro rápido)
+flecha_pimenta.mp3  Flecha de Pimenta  <-  spring_06.ogg (flecha ardida)
+chuva_pedrinha.mp3  Chuva de Flechas  <-  spring_02.ogg (flecha que se divide)
+flecha_trovao.mp3  Flecha do Trovão  <-  retro_laser_01.ogg (flecha elétrica)
+flecha_marimbondo.mp3  Flecha de Marimbondo  <-  spring_08.ogg (flecha do mato)
+saraivada.mp3  Saraivada de Taquara  <-  spring_09.ogg (vários tiros)
+arapuca.mp3  Arapuca do Sertão  <-  wooden_03.ogg (armadilha de madeira)
+tiro_estrela.mp3  Tiro da Estrela  <-  shoot_02.ogg (tiro de luz)
+chuva_fogo.mp3  Chuva de Fogo do Sertão  <-  spell_fire_07.ogg (chuva de fogo)
+corte_duplo.mp3  Corte Duplo  <-  blade_01.ogg (dois cortes rápidos)
+facada_costas.mp3  Facada nas Costas  <-  qubodupImpactMeat01.ogg (facada na carne)
+rasteira.mp3  Rasteira do Beco  <-  sfx100v2_air_03.ogg (rasteira no ar)
+passo_ligeiro.mp3  Passo Ligeiro  <-  sfx100v2_air_01.ogg (avanço veloz)
+redemoinho.mp3  Redemoinho de Peixeiras  <-  swing2.wav (facas girando)
+veneno_coral.mp3  Veneno de Cobra Coral  <-  slime1.wav (veneno borbulhando)
+sombra_cortante.mp3  Sombra Cortante  <-  teleport_02.ogg (sumir e aparecer)
+raio_peixeira.mp3  Raio de Peixeira  <-  retro_laser_02.ogg (descarga na lâmina)
+danca_facas.mp3  Dança das Facas  <-  blade_03.ogg (sequência de cortes)
+estouro_beco.mp3  Estouro do Beco  <-  explosion_01.ogg (bomba de fumaça)

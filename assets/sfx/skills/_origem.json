@@ -1,0 +1,174 @@
+{
+ "pancada": {
+  "origem": "100-cc0-sfx\\_x\\slam_02.ogg",
+  "motivo": "pancada pesada"
+ },
+ "talho": {
+  "origem": "rpg-sound-pack\\_x\\RPG Sound Pack\\battle\\swing.wav",
+  "motivo": "corte largo no ar"
+ },
+ "espetada": {
+  "origem": "80-cc0-rpg-sfx\\_x\\blade_02.ogg",
+  "motivo": "lâmina que fura"
+ },
+ "giro": {
+  "origem": "rpg-sound-pack\\_x\\RPG Sound Pack\\battle\\swing3.wav",
+  "motivo": "giro da arma"
+ },
+ "furacao": {
+  "origem": "100-cc0-sfx-2\\_x\\sfx100v2_air_02.ogg",
+  "motivo": "vento rodando"
+ },
+ "bate_estaca": {
+  "origem": "100-cc0-sfx\\_x\\slam_05.ogg",
+  "motivo": "martelada no chão"
+ },
+ "chicote_fogo": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_03.ogg",
+  "motivo": "estalo de fogo"
+ },
+ "terremoto": {
+  "origem": "sound-effects-pack\\_x\\Ambience\\earthquake.wav",
+  "motivo": "terra tremendo"
+ },
+ "espada_flamejante": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_05.ogg",
+  "motivo": "lâmina pegando fogo"
+ },
+ "pisao_trator": {
+  "origem": "100-cc0-sfx\\_x\\explosion.ogg",
+  "motivo": "estouro pesado"
+ },
+ "bola_fogo": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_01.ogg",
+  "motivo": "bola de fogo"
+ },
+ "faisca": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_01.ogg",
+  "motivo": "faísca mágica"
+ },
+ "raio_caipira": {
+  "origem": "100-cc0-sfx-2\\_x\\sfx100v2_thunder_01.ogg",
+  "motivo": "trovão/raio"
+ },
+ "sopro_gelado": {
+  "origem": "ice-spells\\_x\\coldsnap.wav",
+  "motivo": "frio e gelo"
+ },
+ "bola_relampago": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\retro_laser_02.ogg",
+  "motivo": "descarga elétrica"
+ },
+ "selo_fogo": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_04.ogg",
+  "motivo": "selo de fogo"
+ },
+ "aguaceiro": {
+  "origem": "100-cc0-sfx\\_x\\splash_01.ogg",
+  "motivo": "água caindo"
+ },
+ "coluna_alem": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\teleport_01.ogg",
+  "motivo": "coluna de luz mágica"
+ },
+ "lingua_sogra": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_02.ogg",
+  "motivo": "língua de fogo"
+ },
+ "mata": {
+  "origem": "80-cc0-rpg-sfx\\_x\\creature_slime_03.ogg",
+  "motivo": "força do mato, orgânico"
+ },
+ "estrela_cadente": {
+  "origem": "rpg-sound-pack\\_x\\RPG Sound Pack\\battle\\magic1.wav",
+  "motivo": "magia brilhante"
+ },
+ "chuva_brasas": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_06.ogg",
+  "motivo": "brasas caindo"
+ },
+ "estouro_breu": {
+  "origem": "3-dark-magic-spells\\_x\\dark_magic\\fout-01.flac",
+  "motivo": "magia sombria"
+ },
+ "tiro_certeiro": {
+  "origem": "100-cc0-sfx\\_x\\spring_04.ogg",
+  "motivo": "corda do arco"
+ },
+ "tiro_mosquito": {
+  "origem": "100-cc0-sfx\\_x\\spring_01.ogg",
+  "motivo": "tiro rápido"
+ },
+ "flecha_pimenta": {
+  "origem": "100-cc0-sfx\\_x\\spring_06.ogg",
+  "motivo": "flecha ardida"
+ },
+ "chuva_pedrinha": {
+  "origem": "100-cc0-sfx\\_x\\spring_02.ogg",
+  "motivo": "flecha que se divide"
+ },
+ "flecha_trovao": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\retro_laser_01.ogg",
+  "motivo": "flecha elétrica"
+ },
+ "flecha_marimbondo": {
+  "origem": "100-cc0-sfx\\_x\\spring_08.ogg",
+  "motivo": "flecha do mato"
+ },
+ "saraivada": {
+  "origem": "100-cc0-sfx\\_x\\spring_09.ogg",
+  "motivo": "vários tiros"
+ },
+ "arapuca": {
+  "origem": "100-cc0-sfx\\_x\\wooden_03.ogg",
+  "motivo": "armadilha de madeira"
+ },
+ "tiro_estrela": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\shoot_02.ogg",
+  "motivo": "tiro de luz"
+ },
+ "chuva_fogo": {
+  "origem": "80-cc0-rpg-sfx\\_x\\spell_fire_07.ogg",
+  "motivo": "chuva de fogo"
+ },
+ "corte_duplo": {
+  "origem": "80-cc0-rpg-sfx\\_x\\blade_01.ogg",
+  "motivo": "dois cortes rápidos"
+ },
+ "facada_costas": {
+  "origem": "impact\\_x\\qubodupImpact\\qubodupImpactMeat01.ogg",
+  "motivo": "facada na carne"
+ },
+ "rasteira": {
+  "origem": "100-cc0-sfx-2\\_x\\sfx100v2_air_03.ogg",
+  "motivo": "rasteira no ar"
+ },
+ "passo_ligeiro": {
+  "origem": "100-cc0-sfx-2\\_x\\sfx100v2_air_01.ogg",
+  "motivo": "avanço veloz"
+ },
+ "redemoinho": {
+  "origem": "rpg-sound-pack\\_x\\RPG Sound Pack\\battle\\swing2.wav",
+  "motivo": "facas girando"
+ },
+ "veneno_coral": {
+  "origem": "rpg-sound-pack\\_x\\RPG Sound Pack\\NPC\\slime\\slime1.wav",
+  "motivo": "veneno borbulhando"
+ },
+ "sombra_cortante": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\teleport_02.ogg",
+  "motivo": "sumir e aparecer"
+ },
+ "raio_peixeira": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\retro_laser_02.ogg",
+  "motivo": "descarga na lâmina"
+ },
+ "danca_facas": {
+  "origem": "80-cc0-rpg-sfx\\_x\\blade_03.ogg",
+  "motivo": "sequência de cortes"
+ },
+ "estouro_beco": {
+  "origem": "50-cc0-sci-fi-sfx\\_x\\explosion_01.ogg",
+  "motivo": "bomba de fumaça"
+ }
+}

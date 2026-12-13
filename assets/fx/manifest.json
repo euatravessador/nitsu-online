@@ -1,0 +1,490 @@
+{
+ "corte_classico_1": {
+  "w": 94,
+  "h": 93,
+  "frames": 6,
+  "fps": 22,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "corte_classico_2": {
+  "w": 89,
+  "h": 86,
+  "frames": 6,
+  "fps": 22,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "corte_classico_3": {
+  "w": 123,
+  "h": 119,
+  "frames": 6,
+  "fps": 22,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "corte_classico_4": {
+  "w": 87,
+  "h": 101,
+  "frames": 6,
+  "fps": 22,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "corte_classico_5": {
+  "w": 111,
+  "h": 107,
+  "frames": 6,
+  "fps": 22,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "corte_roxo_1": {
+  "w": 95,
+  "h": 94,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_roxo_2": {
+  "w": 91,
+  "h": 88,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_roxo_3": {
+  "w": 123,
+  "h": 119,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_roxo_4": {
+  "w": 87,
+  "h": 101,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_roxo_5": {
+  "w": 112,
+  "h": 108,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_azul_1": {
+  "w": 94,
+  "h": 93,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_azul_2": {
+  "w": 87,
+  "h": 83,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_azul_3": {
+  "w": 123,
+  "h": 119,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_azul_4": {
+  "w": 85,
+  "h": 101,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_azul_5": {
+  "w": 108,
+  "h": 103,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_fogo_1": {
+  "w": 100,
+  "h": 101,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_fogo_2": {
+  "w": 98,
+  "h": 96,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_fogo_3": {
+  "w": 123,
+  "h": 122,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_fogo_4": {
+  "w": 92,
+  "h": 101,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "corte_fogo_5": {
+  "w": 117,
+  "h": 115,
+  "frames": 6,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "terra_1": {
+  "w": 103,
+  "h": 114,
+  "frames": 5,
+  "fps": 14,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "ira_fogo_1": {
+  "w": 170,
+  "h": 131,
+  "frames": 5,
+  "fps": 14,
+  "blend": "ADD",
+  "loop": false
+ },
+ "terra_2": {
+  "w": 105,
+  "h": 108,
+  "frames": 5,
+  "fps": 14,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "ira_fogo_2": {
+  "w": 161,
+  "h": 170,
+  "frames": 5,
+  "fps": 14,
+  "blend": "ADD",
+  "loop": false
+ },
+ "terra_3": {
+  "w": 96,
+  "h": 101,
+  "frames": 5,
+  "fps": 14,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "ira_fogo_3": {
+  "w": 136,
+  "h": 135,
+  "frames": 5,
+  "fps": 14,
+  "blend": "ADD",
+  "loop": false
+ },
+ "terra_4": {
+  "w": 121,
+  "h": 122,
+  "frames": 5,
+  "fps": 14,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "ira_fogo_4": {
+  "w": 142,
+  "h": 136,
+  "frames": 5,
+  "fps": 14,
+  "blend": "ADD",
+  "loop": false
+ },
+ "terra_5": {
+  "w": 136,
+  "h": 133,
+  "frames": 5,
+  "fps": 14,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "ira_fogo_5": {
+  "w": 139,
+  "h": 136,
+  "frames": 5,
+  "fps": 14,
+  "blend": "ADD",
+  "loop": false
+ },
+ "natureza": {
+  "w": 170,
+  "h": 116,
+  "frames": 24,
+  "fps": 18,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "estrela_pura": {
+  "w": 130,
+  "h": 110,
+  "frames": 25,
+  "fps": 26,
+  "blend": "ADD",
+  "loop": true
+ },
+ "raio_longo": {
+  "w": 220,
+  "h": 110,
+  "frames": 11,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "espada_flamejante": {
+  "w": 170,
+  "h": 76,
+  "frames": 35,
+  "fps": 30,
+  "blend": "ADD",
+  "loop": false
+ },
+ "bola_fogo_viva": {
+  "w": 130,
+  "h": 60,
+  "frames": 20,
+  "fps": 26,
+  "blend": "ADD",
+  "loop": true
+ },
+ "selo_de_fogo": {
+  "w": 150,
+  "h": 132,
+  "frames": 20,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "tesoura_de_fogo": {
+  "w": 118,
+  "h": 150,
+  "frames": 13,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "lingua_de_fogo": {
+  "w": 150,
+  "h": 133,
+  "frames": 20,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "bola_energia": {
+  "w": 80,
+  "h": 67,
+  "frames": 32,
+  "fps": 30,
+  "blend": "ADD",
+  "loop": true
+ },
+ "bola_relampago": {
+  "w": 56,
+  "h": 65,
+  "frames": 20,
+  "fps": 26,
+  "blend": "ADD",
+  "loop": true
+ },
+ "aguaceiro": {
+  "w": 65,
+  "h": 63,
+  "frames": 30,
+  "fps": 24,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "pilar_azul": {
+  "w": 90,
+  "h": 190,
+  "frames": 22,
+  "fps": 22,
+  "blend": "ADD",
+  "loop": false
+ },
+ "estouro_breu": {
+  "w": 50,
+  "h": 47,
+  "frames": 19,
+  "fps": 24,
+  "blend": "NORMAL",
+  "loop": false
+ },
+ "bola_faiscante": {
+  "w": 128,
+  "h": 126,
+  "frames": 25,
+  "fps": 26,
+  "blend": "ADD",
+  "loop": true
+ },
+ "bola_faiscante_vento": {
+  "w": 101,
+  "h": 128,
+  "frames": 25,
+  "fps": 26,
+  "blend": "ADD",
+  "loop": true
+ },
+ "k_star_04": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_star_06": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_spark_03": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_spark_06": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_magic_03": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_magic_05": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_light_02": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_flare_01": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_circle_03": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_fire_01": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_smoke_04": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_twirl_02": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_slash_02": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_slash_03": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_symbol_01": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ },
+ "k_trace_03": {
+  "w": 96,
+  "h": 96,
+  "frames": 1,
+  "fps": 24,
+  "blend": "ADD",
+  "loop": false
+ }
+}
